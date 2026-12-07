@@ -41,4 +41,4 @@ If you fork this repo for your own radar station, set `RADAR_API_BASE` in your f
 
 ---
 
-Back to **[Home](Home)**
+Back to **[Home](Home.md)**

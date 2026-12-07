@@ -92,4 +92,4 @@ Look at `deploy/crontab.example` and install it into `/etc/cron.d/samnet-radar`:
 
 ---
 
-Next: **[4. Public REST API & Nginx Rate Limiting](04-Public-API-and-Nginx-Proxy)**
+Next: **[4. Public REST API & Nginx Rate Limiting](04-Public-API-and-Nginx-Proxy.md)**

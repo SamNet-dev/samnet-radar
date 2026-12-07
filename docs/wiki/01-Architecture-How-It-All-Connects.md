@@ -32,4 +32,4 @@ Building a flight radar sounds complicated, but it breaks down into **5 simple p
 
 ---
 
-Next: **[2. Parts List & Pi Zero Receiver Setup](02-Parts-and-Pi-Zero-Receiver-Setup)**
+Next: **[2. Parts List & Pi Zero Receiver Setup](02-Parts-and-Pi-Zero-Receiver-Setup.md)**

@@ -69,4 +69,4 @@ You should see `"now"`, `"messages"`, and `"aircraft": [...]`! If `"aircraft"` i
 
 ---
 
-Next: **[3. Server Backend & SQLite Collector](03-Server-Backend-and-SQLite-Collector)**
+Next: **[3. Server Backend & SQLite Collector](03-Server-Backend-and-SQLite-Collector.md)**

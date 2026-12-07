@@ -104,4 +104,4 @@ sudo certbot --nginx -d yourdomain.com -d www.yourdomain.com
 
 ---
 
-Next: **[5. Web UI: Live Map, Stats Dashboard & API Docs](05-Web-UI-Map-Stats-and-API-Docs)**
+Next: **[5. Web UI: Live Map, Stats Dashboard & API Docs](05-Web-UI-Map-Stats-and-API-Docs.md)**

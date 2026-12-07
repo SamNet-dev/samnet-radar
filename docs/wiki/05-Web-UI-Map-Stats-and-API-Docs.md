@@ -40,4 +40,4 @@ Open these three URLs on your domain:
 
 ---
 
-Next: **[6. Open Data Sync & Troubleshooting](06-Open-Dataset-and-Troubleshooting)**
+Next: **[6. Open Data Sync & Troubleshooting](06-Open-Dataset-and-Troubleshooting.md)**
