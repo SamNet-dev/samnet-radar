@@ -1,0 +1,812 @@
+{
+  "attribution": {
+    "source": "SamNet Radar (https://www.samnet.dev/radar/)",
+    "repository": "https://github.com/SamNet-dev/samnet-radar",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "synced_at_utc": "2026-12-07T00:00:20Z",
+  "lifetime": [
+    {
+      "type": "B738",
+      "count": 209460,
+      "total": 209460
+    },
+    {
+      "type": "A321",
+      "count": 135753,
+      "total": 135753
+    },
+    {
+      "type": "E75L",
+      "count": 111575,
+      "total": 111575
+    },
+    {
+      "type": "B38M",
+      "count": 103768,
+      "total": 103768
+    },
+    {
+      "type": "C172",
+      "count": 70249,
+      "total": 70249
+    },
+    {
+      "type": "B737",
+      "count": 62922,
+      "total": 62922
+    },
+    {
+      "type": "A21N",
+      "count": 58435,
+      "total": 58435
+    },
+    {
+      "type": "A319",
+      "count": 53107,
+      "total": 53107
+    },
+    {
+      "type": "A320",
+      "count": 44176,
+      "total": 44176
+    },
+    {
+      "type": "CRJ7",
+      "count": 43921,
+      "total": 43921
+    },
+    {
+      "type": "P28A",
+      "count": 34707,
+      "total": 34707
+    },
+    {
+      "type": "B763",
+      "count": 30756,
+      "total": 30756
+    },
+    {
+      "type": "CRJ9",
+      "count": 30114,
+      "total": 30114
+    },
+    {
+      "type": "B739",
+      "count": 26636,
+      "total": 26636
+    },
+    {
+      "type": "E55P",
+      "count": 21156,
+      "total": 21156
+    },
+    {
+      "type": "A20N",
+      "count": 19683,
+      "total": 19683
+    },
+    {
+      "type": "E170",
+      "count": 16820,
+      "total": 16820
+    },
+    {
+      "type": "B39M",
+      "count": 15704,
+      "total": 15704
+    },
+    {
+      "type": "B752",
+      "count": 15652,
+      "total": 15652
+    },
+    {
+      "type": "C68A",
+      "count": 14218,
+      "total": 14218
+    },
+    {
+      "type": "C56X",
+      "count": 12811,
+      "total": 12811
+    },
+    {
+      "type": "CL35",
+      "count": 12464,
+      "total": 12464
+    },
+    {
+      "type": "C152",
+      "count": 12019,
+      "total": 12019
+    },
+    {
+      "type": "BCS3",
+      "count": 10475,
+      "total": 10475
+    },
+    {
+      "type": "CL30",
+      "count": 9892,
+      "total": 9892
+    },
+    {
+      "type": "T38",
+      "count": 9890,
+      "total": 9890
+    },
+    {
+      "type": "C560",
+      "count": 9848,
+      "total": 9848
+    },
+    {
+      "type": "PC12",
+      "count": 9364,
+      "total": 9364
+    },
+    {
+      "type": "B789",
+      "count": 9335,
+      "total": 9335
+    },
+    {
+      "type": "B772",
+      "count": 8305,
+      "total": 8305
+    },
+    {
+      "type": "S22T",
+      "count": 8168,
+      "total": 8168
+    },
+    {
+      "type": "C750",
+      "count": 8094,
+      "total": 8094
+    },
+    {
+      "type": "CL60",
+      "count": 7766,
+      "total": 7766
+    },
+    {
+      "type": "C208",
+      "count": 7694,
+      "total": 7694
+    },
+    {
+      "type": "C182",
+      "count": 7599,
+      "total": 7599
+    },
+    {
+      "type": "GLF4",
+      "count": 7287,
+      "total": 7287
+    },
+    {
+      "type": "BCS1",
+      "count": 7265,
+      "total": 7265
+    },
+    {
+      "type": "BE20",
+      "count": 7104,
+      "total": 7104
+    },
+    {
+      "type": "LJ45",
+      "count": 7076,
+      "total": 7076
+    },
+    {
+      "type": "E145",
+      "count": 6811,
+      "total": 6811
+    },
+    {
+      "type": "C25B",
+      "count": 6772,
+      "total": 6772
+    },
+    {
+      "type": "TEX2",
+      "count": 6653,
+      "total": 6653
+    },
+    {
+      "type": "F2TH",
+      "count": 6625,
+      "total": 6625
+    },
+    {
+      "type": "CRJ2",
+      "count": 6614,
+      "total": 6614
+    },
+    {
+      "type": "BE9L",
+      "count": 6228,
+      "total": 6228
+    },
+    {
+      "type": "GLF5",
+      "count": 6205,
+      "total": 6205
+    },
+    {
+      "type": "H25B",
+      "count": 6167,
+      "total": 6167
+    },
+    {
+      "type": "E545",
+      "count": 6163,
+      "total": 6163
+    },
+    {
+      "type": "C25A",
+      "count": 5963,
+      "total": 5963
+    },
+    {
+      "type": "PA44",
+      "count": 5854,
+      "total": 5854
+    },
+    {
+      "type": "SR22",
+      "count": 5838,
+      "total": 5838
+    },
+    {
+      "type": "E45X",
+      "count": 5836,
+      "total": 5836
+    },
+    {
+      "type": "C700",
+      "count": 5788,
+      "total": 5788
+    },
+    {
+      "type": "C25C",
+      "count": 5652,
+      "total": 5652
+    },
+    {
+      "type": "F900",
+      "count": 5345,
+      "total": 5345
+    },
+    {
+      "type": "B77L",
+      "count": 5272,
+      "total": 5272
+    },
+    {
+      "type": "A306",
+      "count": 5268,
+      "total": 5268
+    },
+    {
+      "type": "B788",
+      "count": 5253,
+      "total": 5253
+    },
+    {
+      "type": "C680",
+      "count": 5201,
+      "total": 5201
+    },
+    {
+      "type": "B350",
+      "count": 5109,
+      "total": 5109
+    },
+    {
+      "type": "BE36",
+      "count": 5044,
+      "total": 5044
+    },
+    {
+      "type": "BE35",
+      "count": 4638,
+      "total": 4638
+    },
+    {
+      "type": "SR20",
+      "count": 4352,
+      "total": 4352
+    },
+    {
+      "type": "G280",
+      "count": 4309,
+      "total": 4309
+    },
+    {
+      "type": "C150",
+      "count": 4281,
+      "total": 4281
+    },
+    {
+      "type": "M20P",
+      "count": 4144,
+      "total": 4144
+    },
+    {
+      "type": "B77W",
+      "count": 4140,
+      "total": 4140
+    },
+    {
+      "type": "GLF6",
+      "count": 3939,
+      "total": 3939
+    },
+    {
+      "type": "GLEX",
+      "count": 3832,
+      "total": 3832
+    },
+    {
+      "type": "LJ60",
+      "count": 3703,
+      "total": 3703
+    },
+    {
+      "type": "B712",
+      "count": 3621,
+      "total": 3621
+    },
+    {
+      "type": "B407",
+      "count": 3523,
+      "total": 3523
+    },
+    {
+      "type": "B744",
+      "count": 3336,
+      "total": 3336
+    },
+    {
+      "type": "A333",
+      "count": 3265,
+      "total": 3265
+    },
+    {
+      "type": "SF50",
+      "count": 3211,
+      "total": 3211
+    },
+    {
+      "type": "A35K",
+      "count": 3144,
+      "total": 3144
+    },
+    {
+      "type": "B753",
+      "count": 3000,
+      "total": 3000
+    },
+    {
+      "type": "C550",
+      "count": 2983,
+      "total": 2983
+    },
+    {
+      "type": "P46T",
+      "count": 2982,
+      "total": 2982
+    },
+    {
+      "type": "BE40",
+      "count": 2979,
+      "total": 2979
+    }
+  ],
+  "today": [
+    {
+      "type": "B738",
+      "count": 464,
+      "total": 464
+    },
+    {
+      "type": "E75L",
+      "count": 263,
+      "total": 263
+    },
+    {
+      "type": "B38M",
+      "count": 244,
+      "total": 244
+    },
+    {
+      "type": "A321",
+      "count": 220,
+      "total": 220
+    },
+    {
+      "type": "B737",
+      "count": 131,
+      "total": 131
+    },
+    {
+      "type": "CRJ7",
+      "count": 120,
+      "total": 120
+    },
+    {
+      "type": "A319",
+      "count": 117,
+      "total": 117
+    },
+    {
+      "type": "A21N",
+      "count": 107,
+      "total": 107
+    },
+    {
+      "type": "A320",
+      "count": 106,
+      "total": 106
+    },
+    {
+      "type": "CRJ9",
+      "count": 67,
+      "total": 67
+    },
+    {
+      "type": "B739",
+      "count": 58,
+      "total": 58
+    },
+    {
+      "type": "E55P",
+      "count": 55,
+      "total": 55
+    },
+    {
+      "type": "E170",
+      "count": 50,
+      "total": 50
+    },
+    {
+      "type": "B763",
+      "count": 48,
+      "total": 48
+    },
+    {
+      "type": "C68A",
+      "count": 40,
+      "total": 40
+    },
+    {
+      "type": "CL35",
+      "count": 39,
+      "total": 39
+    },
+    {
+      "type": "B39M",
+      "count": 30,
+      "total": 30
+    },
+    {
+      "type": "A20N",
+      "count": 28,
+      "total": 28
+    },
+    {
+      "type": "BCS3",
+      "count": 27,
+      "total": 27
+    },
+    {
+      "type": "C560",
+      "count": 26,
+      "total": 26
+    },
+    {
+      "type": "PC12",
+      "count": 23,
+      "total": 23
+    },
+    {
+      "type": "E145",
+      "count": 22,
+      "total": 22
+    },
+    {
+      "type": "C172",
+      "count": 22,
+      "total": 22
+    },
+    {
+      "type": "CL60",
+      "count": 21,
+      "total": 21
+    },
+    {
+      "type": "CL30",
+      "count": 21,
+      "total": 21
+    },
+    {
+      "type": "C750",
+      "count": 21,
+      "total": 21
+    },
+    {
+      "type": "C700",
+      "count": 21,
+      "total": 21
+    },
+    {
+      "type": "LJ45",
+      "count": 20,
+      "total": 20
+    },
+    {
+      "type": "E545",
+      "count": 19,
+      "total": 19
+    },
+    {
+      "type": "C56X",
+      "count": 19,
+      "total": 19
+    },
+    {
+      "type": "B772",
+      "count": 19,
+      "total": 19
+    },
+    {
+      "type": "C25C",
+      "count": 17,
+      "total": 17
+    },
+    {
+      "type": "TEX2",
+      "count": 16,
+      "total": 16
+    },
+    {
+      "type": "GLF4",
+      "count": 16,
+      "total": 16
+    },
+    {
+      "type": "F2TH",
+      "count": 16,
+      "total": 16
+    },
+    {
+      "type": "CRJ2",
+      "count": 16,
+      "total": 16
+    },
+    {
+      "type": "P28A",
+      "count": 15,
+      "total": 15
+    },
+    {
+      "type": "C25B",
+      "count": 15,
+      "total": 15
+    },
+    {
+      "type": "BE20",
+      "count": 15,
+      "total": 15
+    },
+    {
+      "type": "BCS1",
+      "count": 15,
+      "total": 15
+    },
+    {
+      "type": "B789",
+      "count": 15,
+      "total": 15
+    },
+    {
+      "type": "T38",
+      "count": 14,
+      "total": 14
+    },
+    {
+      "type": "C680",
+      "count": 14,
+      "total": 14
+    },
+    {
+      "type": "B752",
+      "count": 14,
+      "total": 14
+    },
+    {
+      "type": "B407",
+      "count": 14,
+      "total": 14
+    },
+    {
+      "type": "GLF6",
+      "count": 13,
+      "total": 13
+    },
+    {
+      "type": "E45X",
+      "count": 12,
+      "total": 12
+    },
+    {
+      "type": "A306",
+      "count": 12,
+      "total": 12
+    },
+    {
+      "type": "P46T",
+      "count": 11,
+      "total": 11
+    },
+    {
+      "type": "G280",
+      "count": 11,
+      "total": 11
+    },
+    {
+      "type": "B77L",
+      "count": 11,
+      "total": 11
+    },
+    {
+      "type": "S22T",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "type": "H25B",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "type": "GLEX",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "type": "C182",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "type": "B744",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "type": "B712",
+      "count": 10,
+      "total": 10
+    },
+    {
+      "type": "GA5C",
+      "count": 9,
+      "total": 9
+    },
+    {
+      "type": "C25A",
+      "count": 9,
+      "total": 9
+    },
+    {
+      "type": "B788",
+      "count": 9,
+      "total": 9
+    },
+    {
+      "type": "GLF5",
+      "count": 8,
+      "total": 8
+    },
+    {
+      "type": "C525",
+      "count": 8,
+      "total": 8
+    },
+    {
+      "type": "A333",
+      "count": 8,
+      "total": 8
+    },
+    {
+      "type": "FA50",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "F900",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "BE9L",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "BE58",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "B77W",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "B748",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "ASTR",
+      "count": 7,
+      "total": 7
+    },
+    {
+      "type": "TBM9",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "PA44",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "MD11",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "HDJT",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "GA6C",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "BE95",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "B753",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "B06",
+      "count": 6,
+      "total": 6
+    },
+    {
+      "type": "T206",
+      "count": 5,
+      "total": 5
+    },
+    {
+      "type": "E550",
+      "count": 5,
+      "total": 5
+    }
+  ]
+}

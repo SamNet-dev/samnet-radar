@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SamNet Radar API — Free DFW ADS-B Live &amp; Historical Aircraft API</title>
+  <meta name="description" content="Free read-only REST API for real-time DFW ADS-B flight tracking, historical aircraft lookup across 40,000+ tails, airline rankings, and daily feeder metrics.">
+  <link rel="canonical" href="https://www.samnet.dev/radar/api-docs/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0d1424;
+      --surface-2: #111a2e;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-hi: rgba(56, 189, 248, 0.35);
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --ok: #34d399;
+      --amber: #fbbf24;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: Inter, system-ui, -apple-system, sans-serif; line-height: 1.6; overflow-x: hidden; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code, pre { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; }
+
+    .container { max-width: 1180px; margin: 0 auto; padding: 20px 20px 64px; }
+
+    /* Header */
+    .topbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 14px; padding-bottom: 18px; border-bottom: 1px solid var(--border); margin-bottom: 28px;
+    }
+    .brand { display: flex; flex-direction: column; }
+    .brand-title { font-size: 18px; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
+    .brand-title span { color: var(--accent); }
+    .brand-sub { font-size: 12px; color: var(--muted); }
+    .nav { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--surface); color: var(--text);
+      font-size: 13px; font-weight: 600; cursor: pointer; transition: border-color .15s, background .15s;
+    }
+    .btn:hover { border-color: rgba(148, 163, 184, 0.35); background: var(--surface-2); text-decoration: none; }
+    .btn.primary { background: #0284c7; border-color: #0284c7; color: #fff; }
+    .btn.primary:hover { background: #0369a1; border-color: #0369a1; }
+    .btn.sm { padding: 6px 12px; font-size: 12px; border-radius: 7px; }
+
+    /* Hero */
+    .hero { margin-bottom: 24px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px; border-radius: 999px;
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--ok); background: rgba(52, 211, 153, 0.1); border: 1px solid rgba(52, 211, 153, 0.25);
+      margin-bottom: 12px;
+    }
+    .hero h1 { font-size: clamp(1.75rem, 3.2vw, 2.4rem); font-weight: 800; letter-spacing: -0.03em; margin: 0 0 10px; color: #f8fafc; }
+    .hero p { margin: 0; color: var(--muted); max-width: 72ch; font-size: 15px; }
+
+    /* Info Strip */
+    .stats-strip {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px; margin: 22px 0;
+    }
+    .stat-box {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 13px 15px; min-width: 0;
+    }
+    .stat-label { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+    .stat-val { font-size: 13px; font-weight: 600; color: #f8fafc; margin-top: 4px; overflow-wrap: anywhere; }
+    .stat-val.mono { font-family: "JetBrains Mono", monospace; color: var(--accent); font-size: 12.5px; }
+
+    /* Main Workspace Grid — minmax(0, 1fr) prevents <pre> blowouts! */
+    .workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 18px;
+      align-items: start;
+    }
+    @media (min-width: 940px) {
+      .workspace { grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); }
+    }
+
+    .panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px; min-width: 0;
+    }
+    .panel-title { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #cbd5e1; margin: 0 0 14px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+
+    /* Quick search bar inside endpoints panel */
+    .search-bar {
+      display: flex; gap: 8px; padding: 8px; border-radius: 10px;
+      background: rgba(2, 6, 23, 0.65); border: 1px solid var(--border); margin-bottom: 12px;
+    }
+    .search-bar input {
+      flex: 1; min-width: 0; background: transparent; border: none; color: #fff;
+      font-family: "JetBrains Mono", monospace; font-size: 13px; padding: 4px 6px; outline: none;
+    }
+
+    /* Endpoint cards */
+    .ep-list { display: flex; flex-direction: column; gap: 10px; }
+    .ep {
+      background: var(--surface-2); border: 1px solid var(--border); border-radius: 11px;
+      padding: 13px 14px; transition: border-color .15s; min-width: 0;
+    }
+    .ep:hover, .ep.active { border-color: var(--border-hi); }
+    .ep-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+    .ep-route { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-width: 0; }
+    .method {
+      font-family: "JetBrains Mono", monospace; font-size: 10px; font-weight: 700;
+      padding: 2px 7px; border-radius: 5px; background: rgba(52, 211, 153, 0.14); color: var(--ok);
+      flex-shrink: 0;
+    }
+    .path { font-size: 12.5px; color: #f8fafc; font-weight: 500; word-break: break-word; }
+    .ep-desc { margin: 7px 0 0; font-size: 12.5px; color: var(--muted); }
+    .ep-desc code { color: #cbd5e1; background: rgba(15, 23, 42, 0.9); padding: 1px 5px; border-radius: 4px; font-size: 11.5px; }
+
+    /* Right side playground */
+    .play-sticky { position: sticky; top: 18px; }
+    .status-bar {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      font-size: 12px; color: var(--muted); background: rgba(2, 6, 23, 0.6);
+      border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; margin-bottom: 10px;
+      overflow: hidden;
+    }
+    .status-url { font-family: "JetBrains Mono", monospace; font-size: 11.5px; color: #cbd5e1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    pre.json-box {
+      margin: 0; background: #04070e; border: 1px solid var(--border); border-radius: 10px;
+      padding: 14px; font-size: 12px; line-height: 1.5; color: #bae6fd;
+      height: 330px; overflow: auto; white-space: pre-wrap; word-break: break-word;
+    }
+
+    /* Code tabs */
+    .tabs { display: flex; gap: 6px; margin: 16px 0 8px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    .tab-pill {
+      background: transparent; border: 1px solid transparent; color: var(--muted);
+      font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 7px; cursor: pointer;
+    }
+    .tab-pill.active { background: rgba(56, 189, 248, 0.14); border-color: var(--border-hi); color: var(--accent); }
+    pre.code-box {
+      margin: 0; background: #04070e; border: 1px solid var(--border); border-radius: 10px;
+      padding: 12px 14px; font-size: 12px; line-height: 1.55; color: #e2e8f0;
+      overflow-x: auto; white-space: pre;
+    }
+
+    /* Architecture cards */
+    .arch-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px; margin-top: 22px;
+    }
+    .arch-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 15px; }
+    .arch-card h3 { margin: 0 0 6px; font-size: 13.5px; color: #f8fafc; }
+    .arch-card p { margin: 0; font-size: 12.5px; color: var(--muted); }
+    .section-block { margin-top: 26px; }
+    .section-heading { font-size: 16px; font-weight: 800; color: #f8fafc; margin: 0 0 12px; letter-spacing: -0.01em; }
+    .tut-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
+    .tut-card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+    .tut-card h3 { margin: 0; font-size: 14px; color: #f8fafc; }
+    .tut-card p { margin: 0; font-size: 12.5px; color: var(--muted); }
+    .notice-box {
+      margin-top: 26px; background: rgba(251, 191, 36, 0.06);
+      border: 1px solid rgba(251, 191, 36, 0.28); border-radius: 14px; padding: 18px;
+    }
+    .notice-box h3 { margin: 0 0 8px; font-size: 14.5px; color: #fde68a; }
+    .notice-box p { margin: 6px 0 0; font-size: 13px; color: #cbd5e1; line-height: 1.65; }
+    .telem-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-bottom: 20px; }
+    .telem-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 10px; }
+    .telem-card { background: var(--surface-2); border: 1px solid var(--border); border-radius: 10px; padding: 12px 13px; min-width: 0; }
+    .telem-k { font-size: 10px; text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; color: var(--muted); }
+    .telem-v { font-family: "JetBrains Mono", monospace; font-size: 16px; font-weight: 700; color: #f8fafc; margin-top: 4px; }
+    .telem-sub { font-size: 11px; color: var(--muted); margin-top: 2px; }
+    .ep-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+    .ep-pill { font-family: "JetBrains Mono", monospace; font-size: 11px; padding: 4px 9px; border-radius: 999px; background: rgba(56,189,248,0.09); border: 1px solid rgba(56,189,248,0.25); color: #bae6fd; }
+
+    .adwrap { max-width: 728px; margin: 22px auto; text-align: center; min-height: 90px; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-title">SamNet <span>Radar API</span></div>
+      <div class="brand-sub">DFW ADS-B Live Feed &amp; 40,900+ Aircraft Archive</div>
+    </div>
+    <nav class="nav">
+      <a class="btn" href="/radar/">Live Map</a>
+      <a class="btn" href="/radar/stats/">Stats Dashboard</a>
+      <a class="btn" href="/radar/stats/#api">API Tab in Stats</a>
+      <a class="btn" href="/tools/">All Tools</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">Free Public Access &bull; Zero Auth &bull; Open CORS</div>
+    <h1>Public ADS-B Radar REST API</h1>
+    <p>Query real-time Dallas&ndash;Fort Worth (DFW) aircraft telemetry, search 40,900+ historically tracked tails, pull daily feeder totals, or inspect airline and aircraft type rankings over HTTPS.</p>
+
+    <div class="stats-strip">
+      <div class="stat-box">
+        <div class="stat-label">Base URL</div>
+        <div class="stat-val mono">https://www.samnet.dev/radar/api</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Authentication</div>
+        <div class="stat-val" style="color:var(--ok)">None Required (Open CORS <code>*</code>)</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Rate &amp; Concurrency Limit</div>
+        <div class="stat-val" style="color:var(--amber)">5 req/s (burst 15) &bull; Max 10 conns/IP</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-label">Response Caching</div>
+        <div class="stat-val">3s Live Snapshot &bull; 20&ndash;30s Aggregates</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="workspace">
+    <!-- Left: Endpoints -->
+    <div class="panel">
+      <div class="panel-title">
+        <span>REST Endpoints</span>
+        <a href="/radar/api/" target="_blank" style="font-size:11.5px;font-weight:600;text-transform:none;letter-spacing:0">Raw JSON Index &rarr;</a>
+      </div>
+
+      <div class="search-bar">
+        <input id="qInput" type="text" value="N236" maxlength="20" placeholder="Search tail, hex, callsign, or type…">
+        <button class="btn primary sm" onclick="runSearch()">Test Search</button>
+      </div>
+
+      <div class="ep-list">
+        <div class="ep" data-ep="/radar/api/v1/live?airborne_only=true&limit=5">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/live?airborne_only=true&amp;limit=5</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/live?airborne_only=true&limit=5')">Try</button>
+          </div>
+          <p class="ep-desc">Live receiver snapshot (3s cache). Optional params: <code>type</code>, <code>callsign</code>, <code>min_alt</code>, <code>airborne_only</code>, <code>limit</code>.</p>
+        </div>
+
+        <div class="ep active" data-ep="/radar/api/v1/stats">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/stats</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/stats')">Try</button>
+          </div>
+          <p class="ep-desc">Today &amp; lifetime unique aircraft counts, daily snapshots, top aircraft, top types, and top origins.</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/aircraft?q=N236&limit=5">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/aircraft?q=N236&amp;limit=5</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/aircraft?q=N236&limit=5')">Try</button>
+          </div>
+          <p class="ep-desc">Full-fleet SQLite search across 40,900+ tails by registration, hex, callsign, or aircraft type (min 2 chars).</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/aircraft/N236NN">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/aircraft/N236NN</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/aircraft/N236NN')">Try</button>
+          </div>
+          <p class="ep-desc">Detailed profile for a registration or 6-char ICAO hex, including observed callsigns, <code>days_seen</code>, and live status.</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/daily?days=14">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/daily?days=14</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/daily?days=14')">Try</button>
+          </div>
+          <p class="ep-desc">Daily unique aircraft, 3-hour deduplicated sightings, and receiver snapshot counts (<code>days=1..365</code>).</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/insights">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/insights</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/insights')">Try</button>
+          </div>
+          <p class="ep-desc">Hall of Fame records, Fleet Loyalty tiers, Day-of-Week &amp; Hour-of-Day banks, Military/Heavy log, and 24-sector Polar RF reach.</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/winds">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/winds</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/winds')">Try</button>
+          </div>
+          <p class="ep-desc">Live upper-air Winds Aloft, Mach, and OAT by altitude band computed from ADS-B EHS jet telemetry over DFW.</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/usage">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/usage</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/usage')">Try</button>
+          </div>
+          <p class="ep-desc">Live API request counters, top endpoints, archive depth, and live Pi Zero RF signal/altitude/speed stats.</p>
+        </div>
+
+        <div class="ep" data-ep="/radar/api/v1/airlines?scope=today">
+          <div class="ep-top">
+            <div class="ep-route"><span class="method">GET</span><code class="path">/v1/airlines?scope=today</code></div>
+            <button class="btn primary sm" onclick="tryEndpoint(this, '/radar/api/v1/airlines?scope=today')">Try</button>
+          </div>
+          <p class="ep-desc">Top 3-letter ICAO airlines (<code>today</code> or <code>lifetime</code>). Also available: <code>/v1/types</code>, <code>/v1/leaderboard</code>, <code>/v1/origins</code>.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Playground -->
+    <div class="panel play-sticky">
+      <div class="panel-title">
+        <span>Live Response</span>
+        <button class="btn sm" onclick="copyCurrentUrl()">Copy URL</button>
+      </div>
+
+      <div class="status-bar">
+        <span class="status-url" id="reqUrl">/radar/api/v1/stats</span>
+        <span id="reqMeta" style="white-space:nowrap;font-weight:600;color:var(--ok)">Ready</span>
+      </div>
+
+      <pre class="json-box" id="outJson">Loading live response…</pre>
+
+      <div class="tabs">
+        <button class="tab-pill active" onclick="showLang(this, 'curl')">cURL</button>
+        <button class="tab-pill" onclick="showLang(this, 'js')">JavaScript</button>
+        <button class="tab-pill" onclick="showLang(this, 'py')">Python</button>
+      </div>
+      <pre class="code-box" id="codeSnippet"></pre>
+    </div>
+  </div>
+
+  <!-- Architecture & Protection -->
+  <div class="arch-grid">
+    <div class="arch-card">
+      <h3>1. Local ADS-B Feeder</h3>
+      <p>Pi Zero 1090 MHz receiver captures Mode-S / ADS-B traffic around Dallas&ndash;Fort Worth over LAN (~14 ms latency).</p>
+    </div>
+    <div class="arch-card">
+      <h3>2. 3-Hour Bucket Collector</h3>
+      <p>Runs every 60s, deduplicating sightings into 3-hour Central Time windows and storing 40,900+ tails in SQLite WAL.</p>
+    </div>
+    <div class="arch-card">
+      <h3>3. Read-Only Cached API</h3>
+      <p>FastAPI serves read-only SQLite + a 3s live cache and 20&ndash;30s stats cache so bursts never overload the feeder.</p>
+    </div>
+    <div class="arch-card">
+      <h3>4. Crash-Proof Guardrails</h3>
+      <p>Nginx caps bursts at <code>5 req/s</code> + <code>10</code> conns/IP (HTTP <code>429</code>); systemd limits RAM to <code>256 MB</code> and CPU to <code>60%</code>.</p>
+    </div>
+  </div>
+
+  <!-- Implementation Guide & Tutorials -->
+  <section class="section-block">
+    <h2 class="section-heading">How to Implement &amp; Tutorials</h2>
+    <div class="arch-grid" style="margin-top:0;margin-bottom:14px">
+      <div class="arch-card">
+        <h3>Polling Cadence</h3>
+        <p>Poll <code>/v1/live</code> every <strong>3&ndash;5 seconds</strong> max. Cache <code>/v1/stats</code>, <code>/v1/daily</code>, <code>/v1/airlines</code>, and <code>/v1/types</code> for <strong>60+ seconds</strong> on your side.</p>
+      </div>
+      <div class="arch-card">
+        <h3>Timeouts &amp; Backoff</h3>
+        <p>Always set a <code>3&ndash;5s</code> request timeout. If you receive HTTP <code>429</code> (rate limit) or <code>503</code> (receiver offline), back off cleanly instead of retrying in a tight loop.</p>
+      </div>
+      <div class="arch-card">
+        <h3>Data Notes</h3>
+        <p><code>sightings</code> uses <strong>3-hour deduplicated Central Time buckets</strong> (not raw pings). <code>alt_baro</code> is feet MSL or <code>"ground"</code>; <code>gs_kt</code> is knots.</p>
+      </div>
+    </div>
+
+    <div class="tut-grid">
+      <div class="tut-card">
+        <h3>1. JavaScript / Browser Live Fetch (With 429 &amp; Error Guard)</h3>
+        <p>Safe polling wrapper for websites, dashboards, or Node.js apps:</p>
+        <pre class="code-box">async function fetchLiveOverhead() {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() =&gt; ctrl.abort(), 4000);
+  try {
+    const res = await fetch(
+      "https://www.samnet.dev/radar/api/v1/live?airborne_only=true&amp;limit=20",
+      { signal: ctrl.signal }
+    );
+    if (res.status === 429) {
+      console.warn("Rate limited - slowing down");
+      return null;
+    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const data = await res.json();
+    console.log(`${data.airborne_in_range} airborne`, data.aircraft);
+    return data;
+  } catch (err) {
+    console.warn("Feed temporarily unavailable:", err.message);
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+setInterval(fetchLiveOverhead, 5000);</pre>
+      </div>
+
+      <div class="tut-card">
+        <h3>2. Python Spotter Script (Look Up Any Tail or Alert on Type)</h3>
+        <p>Watches for interesting aircraft types in DFW airspace with proper timeout and backoff:</p>
+        <pre class="code-box">import time, requests
+
+API = "https://www.samnet.dev/radar/api/v1/live"
+seen = set()
+
+while True:
+    try:
+        r = requests.get(API, params={"airborne_only": "true", "limit": 100}, timeout=4)
+        if r.status_code == 429:
+            time.sleep(int(r.headers.get("Retry-After", 3)))
+            continue
+        r.raise_for_status()
+        for ac in r.json().get("aircraft", []):
+            key = (ac.get("reg"), ac.get("callsign"))
+            if ac.get("type") in {"B744", "B748", "A388"} and key not in seen:
+                seen.add(key)
+                print(f"Heavy spotted: {ac['reg']} ({ac['type']}) @ {ac['alt_baro']} ft")
+    except requests.RequestException as e:
+        print("Feeder unreachable, retrying:", e)
+    time.sleep(5)</pre>
+      </div>
+
+      <div class="tut-card">
+        <h3>3. Home Assistant REST Sensor (YAML)</h3>
+        <p>Track DFW overhead traffic directly on your Home Assistant dashboard:</p>
+        <pre class="code-box">rest:
+  - resource: https://www.samnet.dev/radar/api/v1/stats
+    scan_interval: 60
+    sensor:
+      - name: "SamNet Radar Tails Today"
+        value_template: "{{ value_json.meta.unique_today }}"
+        unit_of_measurement: "aircraft"
+      - name: "SamNet Radar Lifetime Tails"
+        value_template: "{{ value_json.meta.unique_lifetime }}"
+        unit_of_measurement: "aircraft"</pre>
+      </div>
+
+      <div class="tut-card">
+        <h3>4. cURL + jq Quick Recipes</h3>
+        <p>Inspect single aircraft history or today&rsquo;s airline mix straight from terminal:</p>
+        <pre class="code-box"># Check tail N236NN full profile &amp; live status
+curl -s "https://www.samnet.dev/radar/api/v1/aircraft/N236NN" | jq .
+
+# Top 5 airlines seen today
+curl -s "https://www.samnet.dev/radar/api/v1/airlines?scope=today" | jq '.airlines[:5]'
+
+# Last 7 days daily totals
+curl -s "https://www.samnet.dev/radar/api/v1/daily?days=7" | jq '.data'</pre>
+      </div>
+    </div>
+
+    <div class="notice-box">
+      <h3>Self-Hosted Notice &amp; No-Warranty Disclaimer</h3>
+      <p><strong>100% Free &amp; Community Run:</strong> This API is free to use without keys or fees. However, <strong>we provide it &ldquo;AS IS&rdquo; and hold no responsibility or liability</strong> for outages, delayed/inaccurate ADS-B telemetry, breaking schema updates, or any downstream use. <strong>Never use this feed for aviation navigation or safety-critical purposes.</strong></p>
+      <p><strong>Home Server &amp; Pi Zero Hardware:</strong> All data is captured live by a <strong>Raspberry Pi Zero connected to a local 1090 MHz ADS-B receiver</strong> and processed on a <strong>self-hosted home server</strong>. Because it runs on home hardware and residential internet, it may go down at any time for maintenance, reboots, ISP/power hiccups, or hardware changes &mdash; though I work to keep it online and healthy as reliably as possible.</p>
+    </div>
+  </section>
+
+  <!-- Live API Usage, Internal Calls & Receiver Telemetry -->
+  <section class="telem-panel" id="telemetryPanel" style="margin-top:24px">
+    <div class="panel-title">
+      <span>API Usage, Internal Calls &amp; Pi Zero Telemetry</span>
+      <button class="btn sm" onclick="loadTelemetry()">Refresh</button>
+    </div>
+    <div class="telem-grid">
+      <div class="telem-card">
+        <div class="telem-k">Public API Calls Today</div>
+        <div class="telem-v" id="tmApiToday">--</div>
+        <div class="telem-sub" id="tmApiTotal">Total: --</div>
+      </div>
+      <div class="telem-card">
+        <div class="telem-k">Our Internal Calls Today</div>
+        <div class="telem-v" style="color:#a78bfa" id="tmInternalToday">--</div>
+        <div class="telem-sub" id="tmInternalSub">Map / Stats / Collector</div>
+      </div>
+      <div class="telem-card">
+        <div class="telem-k">Avg API Latency</div>
+        <div class="telem-v" style="color:var(--ok)" id="tmLatency">--</div>
+        <div class="telem-sub" id="tmCallers">Callers today: --</div>
+      </div>
+      <div class="telem-card">
+        <div class="telem-k">Receiver Rate (1m)</div>
+        <div class="telem-v" style="color:var(--accent)" id="tmMsgRate">--</div>
+        <div class="telem-sub" id="tmMsgsTotal">Msgs: --</div>
+      </div>
+      <div class="telem-card">
+        <div class="telem-k">Airborne Now</div>
+        <div class="telem-v" id="tmAirborne">--</div>
+        <div class="telem-sub" id="tmRecords">--</div>
+      </div>
+      <div class="telem-card">
+        <div class="telem-k">RF SNR &amp; Archive</div>
+        <div class="telem-v" id="tmSnr">--</div>
+        <div class="telem-sub" id="tmSnaps">Snapshots: --</div>
+      </div>
+    </div>
+    <div class="ep-pills" id="tmTopEps"></div>
+  </section>
+
+  </div>
+
+<script>
+let currentPath = '/radar/api/v1/stats';
+let currentLang = 'curl';
+
+function updateSnippet() {
+  const full = 'https://www.samnet.dev' + currentPath;
+  const box = document.getElementById('codeSnippet');
+  if (currentLang === 'curl') {
+    box.textContent = `curl -s "${full}" | jq .`;
+  } else if (currentLang === 'js') {
+    box.textContent = `const res = await fetch("${full}");\nconst data = await res.json();\nconsole.log(data);`;
+  } else {
+    box.textContent = `import requests\ndata = requests.get("${full}", timeout=5).json()\nprint(data)`;
+  }
+}
+
+function showLang(btn, lang) {
+  currentLang = lang;
+  document.querySelectorAll('.tab-pill').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  updateSnippet();
+}
+
+function runSearch() {
+  const val = (document.getElementById('qInput').value || '').trim() || 'N236';
+  tryEndpoint(null, `/radar/api/v1/aircraft?q=${encodeURIComponent(val)}&limit=5`);
+}
+
+function copyCurrentUrl() {
+  navigator.clipboard?.writeText('https://www.samnet.dev' + currentPath);
+}
+
+async function tryEndpoint(btn, url) {
+  currentPath = url;
+  updateSnippet();
+  document.querySelectorAll('.ep').forEach(el => el.classList.toggle('active', el.dataset.ep === url));
+  document.getElementById('reqUrl').textContent = url;
+  const meta = document.getElementById('reqMeta');
+  const out = document.getElementById('outJson');
+  meta.textContent = 'Loading…';
+  meta.style.color = '#94a3b8';
+  try {
+    const t0 = performance.now();
+    const res = await fetch(url, { cache: 'no-store' });
+    const ms = Math.round(performance.now() - t0);
+    const data = await res.json();
+    meta.textContent = `HTTP ${res.status} (${ms}ms)`;
+    meta.style.color = res.ok ? '#34d399' : '#f87171';
+    out.textContent = JSON.stringify(data, null, 2);
+  } catch (err) {
+    meta.textContent = 'Error';
+    meta.style.color = '#f87171';
+    out.textContent = String(err);
+  }
+}
+
+async function loadTelemetry() {
+  try {
+    const res = await fetch('/radar/api/v1/usage', { cache: 'no-store' });
+    if (!res.ok) return;
+    const d = await res.json();
+    const u = d.api_usage || {}, iu = d.internal_usage || {}, a = d.archive || {}, r = d.live_receiver || {};
+    const fmt = (n) => (n === null || n === undefined) ? '--' : Number(n).toLocaleString('en-US');
+    document.getElementById('tmApiToday').textContent = fmt(u.today_requests);
+    document.getElementById('tmApiTotal').textContent = `Total: ${fmt(u.total_requests)}`;
+    document.getElementById('tmInternalToday').textContent = fmt(iu.today_total_calls);
+    document.getElementById('tmInternalSub').textContent = `Map ${fmt(iu.radar_map_feeds_today)} • Stats ${fmt(iu.dashboard_json_today)} • Col ${fmt(iu.collector_snapshots_today)}`;
+    document.getElementById('tmLatency').textContent = `${u.avg_latency_ms ?? '--'} ms`;
+    document.getElementById('tmCallers').textContent = `Callers today: ${fmt(u.unique_callers_today)}`;
+    document.getElementById('tmMsgRate').textContent = r.msgs_per_sec_1m ? `${r.msgs_per_sec_1m} /s` : '--';
+    document.getElementById('tmMsgsTotal').textContent = `Msgs: ${fmt(r.messages_total)}`;
+    document.getElementById('tmAirborne').textContent = fmt(r.airborne_now);
+    document.getElementById('tmRecords').textContent = `${fmt(r.highest_alt_ft)} ft • ${r.fastest_gs_kt ?? '--'} kt`;
+    document.getElementById('tmSnr').textContent = r.snr_db !== null && r.snr_db !== undefined ? `${r.snr_db} dB (${r.feeder_uptime_days ?? '--'}d up)` : '--';
+    document.getElementById('tmSnaps').textContent = `${fmt(a.days_logged)}d • ${fmt(a.total_snapshots)} snaps`;
+    const pills = (u.top_endpoints || []).map(x => `<span class="ep-pill">${x.endpoint}: <strong>${fmt(x.hits)}</strong></span>`).join('');
+    document.getElementById('tmTopEps').innerHTML = pills;
+  } catch (_) {}
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  loadTelemetry();
+  updateSnippet();
+  tryEndpoint(null, '/radar/api/v1/stats');
+});
+</script>
+</body>
+</html>

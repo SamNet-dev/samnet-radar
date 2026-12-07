@@ -1,0 +1,8 @@
+# Example crontab entries for the Radar host (/etc/crontab or root crontab)
+# Load environment variables from /opt/samnet-radar/.env
+
+# Run ADS-B snapshot + 3-hour deduplicated SQLite aggregator every minute with flock lock
+* * * * * root flock -n /run/samnet-radar-stats.lock bash -c 'set -a && source /opt/samnet-radar/.env && set +a && /opt/samnet-radar/venv/bin/python /opt/samnet-radar/backend/radar_stats.py >> /var/log/samnet-radar-stats.log 2>&1'
+
+# Daily SQLite hot online backup at 03:15 local time (keeps 14 days)
+15 3 * * * root sqlite3 /opt/samnet-radar/data/radar_stats.sqlite3 ".backup '/var/backups/samnet-radar/radar_stats-$(date +\%F).sqlite3'" && find /var/backups/samnet-radar -name '*.sqlite3' -mtime +14 -delete

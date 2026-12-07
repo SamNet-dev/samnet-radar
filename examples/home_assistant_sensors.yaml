@@ -1,0 +1,31 @@
+# Home Assistant REST sensors for SamNet DFW Radar
+# Data by SamNet Radar (https://www.samnet.dev/radar/) - CC BY 4.0
+
+rest:
+  - resource: https://www.samnet.dev/radar/api/v1/stats
+    scan_interval: 60
+    sensor:
+      - name: "SamNet Radar Unique Aircraft Today"
+        unique_id: samnet_radar_unique_today
+        value_template: "{{ value_json.meta.unique_today }}"
+        unit_of_measurement: "aircraft"
+        icon: mdi:airplane
+      - name: "SamNet Radar Lifetime Tracked Tails"
+        unique_id: samnet_radar_lifetime_tails
+        value_template: "{{ value_json.meta.unique_lifetime }}"
+        unit_of_measurement: "aircraft"
+        icon: mdi:database
+      - name: "SamNet Radar Live Snapshot Aircraft"
+        unique_id: samnet_radar_live_count
+        value_template: "{{ value_json.meta.snapshot_aircraft }}"
+        unit_of_measurement: "aircraft"
+        icon: mdi:radar
+
+  - resource: https://www.samnet.dev/radar/api/v1/winds
+    scan_interval: 30
+    sensor:
+      - name: "SamNet DFW Airborne Now"
+        unique_id: samnet_dfw_airborne_now
+        value_template: "{{ value_json.airspace_live.total_aircraft }}"
+        unit_of_measurement: "aircraft"
+        icon: mdi:airplane-takeoff

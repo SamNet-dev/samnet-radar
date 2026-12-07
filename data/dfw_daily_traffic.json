@@ -1,0 +1,2113 @@
+{
+  "attribution": {
+    "source": "SamNet Radar (https://www.samnet.dev/radar/)",
+    "repository": "https://github.com/SamNet-dev/samnet-radar",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "synced_at_utc": "2026-12-07T00:00:20Z",
+  "count": 350,
+  "first_day": "2025-12-15",
+  "last_day": "2026-12-06",
+  "data": [
+    {
+      "day": "2025-12-15",
+      "unique_aircraft": 1627,
+      "sightings": 3075,
+      "snapshots": 172
+    },
+    {
+      "day": "2025-12-16",
+      "unique_aircraft": 2792,
+      "sightings": 5365,
+      "snapshots": 1373
+    },
+    {
+      "day": "2025-12-17",
+      "unique_aircraft": 2585,
+      "sightings": 4784,
+      "snapshots": 1371
+    },
+    {
+      "day": "2025-12-18",
+      "unique_aircraft": 3033,
+      "sightings": 5566,
+      "snapshots": 1371
+    },
+    {
+      "day": "2025-12-19",
+      "unique_aircraft": 3264,
+      "sightings": 6114,
+      "snapshots": 1294
+    },
+    {
+      "day": "2025-12-20",
+      "unique_aircraft": 3087,
+      "sightings": 5719,
+      "snapshots": 1142
+    },
+    {
+      "day": "2025-12-21",
+      "unique_aircraft": 2720,
+      "sightings": 5112,
+      "snapshots": 1060
+    },
+    {
+      "day": "2025-12-22",
+      "unique_aircraft": 2739,
+      "sightings": 5196,
+      "snapshots": 1001
+    },
+    {
+      "day": "2025-12-23",
+      "unique_aircraft": 2902,
+      "sightings": 5439,
+      "snapshots": 946
+    },
+    {
+      "day": "2025-12-24",
+      "unique_aircraft": 2205,
+      "sightings": 3854,
+      "snapshots": 968
+    },
+    {
+      "day": "2025-12-25",
+      "unique_aircraft": 1864,
+      "sightings": 3532,
+      "snapshots": 958
+    },
+    {
+      "day": "2025-12-26",
+      "unique_aircraft": 2988,
+      "sightings": 5523,
+      "snapshots": 989
+    },
+    {
+      "day": "2025-12-27",
+      "unique_aircraft": 2939,
+      "sightings": 5453,
+      "snapshots": 1105
+    },
+    {
+      "day": "2025-12-28",
+      "unique_aircraft": 2479,
+      "sightings": 4713,
+      "snapshots": 1088
+    },
+    {
+      "day": "2025-12-29",
+      "unique_aircraft": 2535,
+      "sightings": 4891,
+      "snapshots": 1073
+    },
+    {
+      "day": "2025-12-30",
+      "unique_aircraft": 2781,
+      "sightings": 5419,
+      "snapshots": 1055
+    },
+    {
+      "day": "2025-12-31",
+      "unique_aircraft": 2431,
+      "sightings": 4479,
+      "snapshots": 1036
+    },
+    {
+      "day": "2026-01-01",
+      "unique_aircraft": 2260,
+      "sightings": 4248,
+      "snapshots": 1023
+    },
+    {
+      "day": "2026-01-02",
+      "unique_aircraft": 1994,
+      "sightings": 3153,
+      "snapshots": 759
+    },
+    {
+      "day": "2026-01-03",
+      "unique_aircraft": 2798,
+      "sightings": 5376,
+      "snapshots": 1422
+    },
+    {
+      "day": "2026-01-04",
+      "unique_aircraft": 2696,
+      "sightings": 5138,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-01-05",
+      "unique_aircraft": 2733,
+      "sightings": 5001,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-01-06",
+      "unique_aircraft": 2773,
+      "sightings": 5208,
+      "snapshots": 1432
+    },
+    {
+      "day": "2026-01-07",
+      "unique_aircraft": 2839,
+      "sightings": 5219,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-08",
+      "unique_aircraft": 2610,
+      "sightings": 4794,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-01-09",
+      "unique_aircraft": 2900,
+      "sightings": 5295,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-01-10",
+      "unique_aircraft": 2327,
+      "sightings": 4234,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-11",
+      "unique_aircraft": 2720,
+      "sightings": 4994,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-12",
+      "unique_aircraft": 2654,
+      "sightings": 4976,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-01-13",
+      "unique_aircraft": 2799,
+      "sightings": 5164,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-01-14",
+      "unique_aircraft": 2610,
+      "sightings": 4694,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-15",
+      "unique_aircraft": 3076,
+      "sightings": 5731,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-16",
+      "unique_aircraft": 2760,
+      "sightings": 5009,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-17",
+      "unique_aircraft": 2311,
+      "sightings": 4251,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-18",
+      "unique_aircraft": 2443,
+      "sightings": 4503,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-01-19",
+      "unique_aircraft": 2578,
+      "sightings": 4727,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-01-20",
+      "unique_aircraft": 2716,
+      "sightings": 5106,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-21",
+      "unique_aircraft": 2605,
+      "sightings": 4774,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-22",
+      "unique_aircraft": 2817,
+      "sightings": 5202,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-23",
+      "unique_aircraft": 2062,
+      "sightings": 3816,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-24",
+      "unique_aircraft": 896,
+      "sightings": 1253,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-25",
+      "unique_aircraft": 1086,
+      "sightings": 1616,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-26",
+      "unique_aircraft": 1568,
+      "sightings": 2381,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-27",
+      "unique_aircraft": 1843,
+      "sightings": 3142,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-28",
+      "unique_aircraft": 2183,
+      "sightings": 3885,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-29",
+      "unique_aircraft": 2440,
+      "sightings": 4463,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-30",
+      "unique_aircraft": 2569,
+      "sightings": 4688,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-01-31",
+      "unique_aircraft": 2063,
+      "sightings": 3857,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-01",
+      "unique_aircraft": 2471,
+      "sightings": 4639,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-02-02",
+      "unique_aircraft": 2544,
+      "sightings": 4830,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-03",
+      "unique_aircraft": 2648,
+      "sightings": 4796,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-02-04",
+      "unique_aircraft": 2773,
+      "sightings": 4990,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-05",
+      "unique_aircraft": 3001,
+      "sightings": 5491,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-06",
+      "unique_aircraft": 2186,
+      "sightings": 3228,
+      "snapshots": 898
+    },
+    {
+      "day": "2026-02-08",
+      "unique_aircraft": 712,
+      "sightings": 855,
+      "snapshots": 324
+    },
+    {
+      "day": "2026-02-09",
+      "unique_aircraft": 2809,
+      "sightings": 5222,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-02-10",
+      "unique_aircraft": 2613,
+      "sightings": 4960,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-02-11",
+      "unique_aircraft": 2970,
+      "sightings": 5517,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-02-12",
+      "unique_aircraft": 3227,
+      "sightings": 6048,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-02-13",
+      "unique_aircraft": 2903,
+      "sightings": 5491,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-02-14",
+      "unique_aircraft": 1603,
+      "sightings": 2964,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-02-15",
+      "unique_aircraft": 2582,
+      "sightings": 4858,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-16",
+      "unique_aircraft": 3208,
+      "sightings": 5739,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-17",
+      "unique_aircraft": 2683,
+      "sightings": 4985,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-18",
+      "unique_aircraft": 2946,
+      "sightings": 5536,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-02-19",
+      "unique_aircraft": 2970,
+      "sightings": 5535,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-20",
+      "unique_aircraft": 3033,
+      "sightings": 5654,
+      "snapshots": 1386
+    },
+    {
+      "day": "2026-02-21",
+      "unique_aircraft": 2518,
+      "sightings": 4641,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-02-22",
+      "unique_aircraft": 2792,
+      "sightings": 5127,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-23",
+      "unique_aircraft": 2790,
+      "sightings": 5210,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-02-24",
+      "unique_aircraft": 2689,
+      "sightings": 4875,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-02-25",
+      "unique_aircraft": 2981,
+      "sightings": 5607,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-02-26",
+      "unique_aircraft": 3051,
+      "sightings": 5727,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-27",
+      "unique_aircraft": 3198,
+      "sightings": 6037,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-02-28",
+      "unique_aircraft": 2623,
+      "sightings": 4951,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-01",
+      "unique_aircraft": 2855,
+      "sightings": 5228,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-02",
+      "unique_aircraft": 2860,
+      "sightings": 5200,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-03",
+      "unique_aircraft": 2430,
+      "sightings": 4007,
+      "snapshots": 1096
+    },
+    {
+      "day": "2026-03-04",
+      "unique_aircraft": 2654,
+      "sightings": 4844,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-03-05",
+      "unique_aircraft": 2872,
+      "sightings": 5458,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-06",
+      "unique_aircraft": 2909,
+      "sightings": 5264,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-03-07",
+      "unique_aircraft": 1940,
+      "sightings": 3455,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-08",
+      "unique_aircraft": 2950,
+      "sightings": 5522,
+      "snapshots": 1380
+    },
+    {
+      "day": "2026-03-09",
+      "unique_aircraft": 2730,
+      "sightings": 5150,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-10",
+      "unique_aircraft": 2477,
+      "sightings": 4550,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-03-11",
+      "unique_aircraft": 2616,
+      "sightings": 4897,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-03-12",
+      "unique_aircraft": 3298,
+      "sightings": 6310,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-13",
+      "unique_aircraft": 3273,
+      "sightings": 6164,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-14",
+      "unique_aircraft": 2891,
+      "sightings": 5402,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-15",
+      "unique_aircraft": 2469,
+      "sightings": 4396,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-16",
+      "unique_aircraft": 2608,
+      "sightings": 4781,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-03-17",
+      "unique_aircraft": 2882,
+      "sightings": 5370,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-18",
+      "unique_aircraft": 3076,
+      "sightings": 5784,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-19",
+      "unique_aircraft": 3146,
+      "sightings": 5945,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-20",
+      "unique_aircraft": 3286,
+      "sightings": 6040,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-21",
+      "unique_aircraft": 2963,
+      "sightings": 5562,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-22",
+      "unique_aircraft": 3118,
+      "sightings": 5587,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-03-23",
+      "unique_aircraft": 2944,
+      "sightings": 5571,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-24",
+      "unique_aircraft": 2961,
+      "sightings": 5588,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-03-25",
+      "unique_aircraft": 3179,
+      "sightings": 5976,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-26",
+      "unique_aircraft": 3319,
+      "sightings": 6146,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-03-27",
+      "unique_aircraft": 2937,
+      "sightings": 5362,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-28",
+      "unique_aircraft": 2649,
+      "sightings": 4992,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-29",
+      "unique_aircraft": 2912,
+      "sightings": 5396,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-30",
+      "unique_aircraft": 2691,
+      "sightings": 5105,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-03-31",
+      "unique_aircraft": 2893,
+      "sightings": 5351,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-04-01",
+      "unique_aircraft": 2795,
+      "sightings": 5185,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-04-02",
+      "unique_aircraft": 2769,
+      "sightings": 5157,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-04-03",
+      "unique_aircraft": 2680,
+      "sightings": 4963,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-04-04",
+      "unique_aircraft": 1833,
+      "sightings": 3350,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-04-05",
+      "unique_aircraft": 2377,
+      "sightings": 4489,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-04-06",
+      "unique_aircraft": 2954,
+      "sightings": 5591,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-07",
+      "unique_aircraft": 2849,
+      "sightings": 5335,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-08",
+      "unique_aircraft": 2873,
+      "sightings": 5492,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-04-09",
+      "unique_aircraft": 3013,
+      "sightings": 5628,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-10",
+      "unique_aircraft": 3054,
+      "sightings": 5690,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-04-11",
+      "unique_aircraft": 2158,
+      "sightings": 4134,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-04-12",
+      "unique_aircraft": 2132,
+      "sightings": 4056,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-13",
+      "unique_aircraft": 2570,
+      "sightings": 4736,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-14",
+      "unique_aircraft": 2356,
+      "sightings": 4425,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-15",
+      "unique_aircraft": 2645,
+      "sightings": 4837,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-04-16",
+      "unique_aircraft": 3074,
+      "sightings": 5718,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-04-17",
+      "unique_aircraft": 3208,
+      "sightings": 5726,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-18",
+      "unique_aircraft": 1923,
+      "sightings": 3618,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-19",
+      "unique_aircraft": 2833,
+      "sightings": 5288,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-04-20",
+      "unique_aircraft": 2774,
+      "sightings": 5300,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-04-21",
+      "unique_aircraft": 2156,
+      "sightings": 4099,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-04-22",
+      "unique_aircraft": 2517,
+      "sightings": 4738,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-04-23",
+      "unique_aircraft": 3287,
+      "sightings": 5880,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-04-24",
+      "unique_aircraft": 3115,
+      "sightings": 5706,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-04-25",
+      "unique_aircraft": 2062,
+      "sightings": 3911,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-04-26",
+      "unique_aircraft": 2527,
+      "sightings": 4696,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-04-27",
+      "unique_aircraft": 2869,
+      "sightings": 5342,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-04-28",
+      "unique_aircraft": 2339,
+      "sightings": 4101,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-04-29",
+      "unique_aircraft": 2570,
+      "sightings": 4751,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-04-30",
+      "unique_aircraft": 2670,
+      "sightings": 4948,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-05-01",
+      "unique_aircraft": 2673,
+      "sightings": 5040,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-02",
+      "unique_aircraft": 2534,
+      "sightings": 4815,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-05-03",
+      "unique_aircraft": 2811,
+      "sightings": 5204,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-04",
+      "unique_aircraft": 2563,
+      "sightings": 4787,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-05-05",
+      "unique_aircraft": 2604,
+      "sightings": 4884,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-05-06",
+      "unique_aircraft": 2607,
+      "sightings": 4817,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-07",
+      "unique_aircraft": 3052,
+      "sightings": 5630,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-05-08",
+      "unique_aircraft": 2762,
+      "sightings": 5182,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-05-09",
+      "unique_aircraft": 2344,
+      "sightings": 4501,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-10",
+      "unique_aircraft": 1734,
+      "sightings": 3096,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-05-11",
+      "unique_aircraft": 2680,
+      "sightings": 5018,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-12",
+      "unique_aircraft": 2866,
+      "sightings": 5415,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-13",
+      "unique_aircraft": 2916,
+      "sightings": 5549,
+      "snapshots": 1432
+    },
+    {
+      "day": "2026-05-14",
+      "unique_aircraft": 2924,
+      "sightings": 5557,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-15",
+      "unique_aircraft": 2699,
+      "sightings": 5060,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-16",
+      "unique_aircraft": 2372,
+      "sightings": 4536,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-17",
+      "unique_aircraft": 2502,
+      "sightings": 4663,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-18",
+      "unique_aircraft": 2785,
+      "sightings": 5077,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-05-19",
+      "unique_aircraft": 2289,
+      "sightings": 3765,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-20",
+      "unique_aircraft": 2664,
+      "sightings": 4915,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-21",
+      "unique_aircraft": 2366,
+      "sightings": 4483,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-22",
+      "unique_aircraft": 2760,
+      "sightings": 5235,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-05-23",
+      "unique_aircraft": 2327,
+      "sightings": 4602,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-24",
+      "unique_aircraft": 2025,
+      "sightings": 3832,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-25",
+      "unique_aircraft": 2480,
+      "sightings": 4635,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-26",
+      "unique_aircraft": 2671,
+      "sightings": 5116,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-05-27",
+      "unique_aircraft": 2695,
+      "sightings": 5078,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-28",
+      "unique_aircraft": 2772,
+      "sightings": 5279,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-05-29",
+      "unique_aircraft": 2905,
+      "sightings": 5551,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-05-30",
+      "unique_aircraft": 2546,
+      "sightings": 4959,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-05-31",
+      "unique_aircraft": 2696,
+      "sightings": 5149,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-06-01",
+      "unique_aircraft": 2869,
+      "sightings": 5455,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-06-02",
+      "unique_aircraft": 2739,
+      "sightings": 4983,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-06-03",
+      "unique_aircraft": 2862,
+      "sightings": 5478,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-06-04",
+      "unique_aircraft": 2851,
+      "sightings": 5444,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-06-05",
+      "unique_aircraft": 2396,
+      "sightings": 4687,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-06-06",
+      "unique_aircraft": 1836,
+      "sightings": 3455,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-06-07",
+      "unique_aircraft": 2315,
+      "sightings": 4344,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-06-08",
+      "unique_aircraft": 2768,
+      "sightings": 5213,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-06-09",
+      "unique_aircraft": 2783,
+      "sightings": 5358,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-06-10",
+      "unique_aircraft": 2854,
+      "sightings": 5391,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-06-11",
+      "unique_aircraft": 3059,
+      "sightings": 5664,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-06-12",
+      "unique_aircraft": 2658,
+      "sightings": 4809,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-06-13",
+      "unique_aircraft": 2794,
+      "sightings": 5282,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-06-14",
+      "unique_aircraft": 2457,
+      "sightings": 4478,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-06-15",
+      "unique_aircraft": 2624,
+      "sightings": 5000,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-06-16",
+      "unique_aircraft": 3008,
+      "sightings": 5583,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-06-17",
+      "unique_aircraft": 3070,
+      "sightings": 5742,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-06-18",
+      "unique_aircraft": 3192,
+      "sightings": 5917,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-06-19",
+      "unique_aircraft": 2134,
+      "sightings": 3701,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-06-20",
+      "unique_aircraft": 2417,
+      "sightings": 4658,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-06-21",
+      "unique_aircraft": 3084,
+      "sightings": 5729,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-06-22",
+      "unique_aircraft": 2858,
+      "sightings": 5291,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-06-23",
+      "unique_aircraft": 1049,
+      "sightings": 1340,
+      "snapshots": 553
+    },
+    {
+      "day": "2026-06-26",
+      "unique_aircraft": 2904,
+      "sightings": 5422,
+      "snapshots": 1372
+    },
+    {
+      "day": "2026-06-27",
+      "unique_aircraft": 2418,
+      "sightings": 4650,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-06-28",
+      "unique_aircraft": 2471,
+      "sightings": 4721,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-06-29",
+      "unique_aircraft": 2549,
+      "sightings": 4885,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-06-30",
+      "unique_aircraft": 2699,
+      "sightings": 5245,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-01",
+      "unique_aircraft": 2866,
+      "sightings": 5521,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-07-02",
+      "unique_aircraft": 2846,
+      "sightings": 5558,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-03",
+      "unique_aircraft": 2479,
+      "sightings": 4780,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-04",
+      "unique_aircraft": 1987,
+      "sightings": 3629,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-07-05",
+      "unique_aircraft": 24,
+      "sightings": 24,
+      "snapshots": 70
+    },
+    {
+      "day": "2026-07-06",
+      "unique_aircraft": 2225,
+      "sightings": 3870,
+      "snapshots": 792
+    },
+    {
+      "day": "2026-07-07",
+      "unique_aircraft": 2754,
+      "sightings": 5201,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-08",
+      "unique_aircraft": 2767,
+      "sightings": 5295,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-09",
+      "unique_aircraft": 2895,
+      "sightings": 5534,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-10",
+      "unique_aircraft": 2883,
+      "sightings": 5509,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-11",
+      "unique_aircraft": 2533,
+      "sightings": 4974,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-12",
+      "unique_aircraft": 2329,
+      "sightings": 4333,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-13",
+      "unique_aircraft": 2489,
+      "sightings": 4904,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-07-14",
+      "unique_aircraft": 2855,
+      "sightings": 5534,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-15",
+      "unique_aircraft": 2824,
+      "sightings": 5360,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-16",
+      "unique_aircraft": 2637,
+      "sightings": 5044,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-17",
+      "unique_aircraft": 2657,
+      "sightings": 5083,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-07-18",
+      "unique_aircraft": 2385,
+      "sightings": 4690,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-07-19",
+      "unique_aircraft": 1338,
+      "sightings": 1924,
+      "snapshots": 766
+    },
+    {
+      "day": "2026-07-20",
+      "unique_aircraft": 2445,
+      "sightings": 4328,
+      "snapshots": 965
+    },
+    {
+      "day": "2026-07-21",
+      "unique_aircraft": 2713,
+      "sightings": 5278,
+      "snapshots": 1431
+    },
+    {
+      "day": "2026-07-22",
+      "unique_aircraft": 2833,
+      "sightings": 5349,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-23",
+      "unique_aircraft": 3135,
+      "sightings": 5787,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-07-24",
+      "unique_aircraft": 2775,
+      "sightings": 5214,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-07-25",
+      "unique_aircraft": 2439,
+      "sightings": 4790,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-07-26",
+      "unique_aircraft": 2638,
+      "sightings": 5002,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-07-27",
+      "unique_aircraft": 2734,
+      "sightings": 5300,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-07-28",
+      "unique_aircraft": 2837,
+      "sightings": 5406,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-07-29",
+      "unique_aircraft": 2832,
+      "sightings": 5444,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-07-30",
+      "unique_aircraft": 2948,
+      "sightings": 5648,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-07-31",
+      "unique_aircraft": 2984,
+      "sightings": 5653,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-08-01",
+      "unique_aircraft": 2495,
+      "sightings": 4759,
+      "snapshots": 1427
+    },
+    {
+      "day": "2026-08-02",
+      "unique_aircraft": 1211,
+      "sightings": 1651,
+      "snapshots": 578
+    },
+    {
+      "day": "2026-08-03",
+      "unique_aircraft": 2664,
+      "sightings": 5097,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-08-04",
+      "unique_aircraft": 2710,
+      "sightings": 5178,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-08-05",
+      "unique_aircraft": 2696,
+      "sightings": 5142,
+      "snapshots": 1432
+    },
+    {
+      "day": "2026-08-06",
+      "unique_aircraft": 2987,
+      "sightings": 5649,
+      "snapshots": 1428
+    },
+    {
+      "day": "2026-08-07",
+      "unique_aircraft": 2854,
+      "sightings": 5295,
+      "snapshots": 1431
+    },
+    {
+      "day": "2026-08-08",
+      "unique_aircraft": 2342,
+      "sightings": 4449,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-08-09",
+      "unique_aircraft": 2604,
+      "sightings": 4951,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-08-10",
+      "unique_aircraft": 2721,
+      "sightings": 5044,
+      "snapshots": 1427
+    },
+    {
+      "day": "2026-08-11",
+      "unique_aircraft": 2620,
+      "sightings": 4998,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-08-12",
+      "unique_aircraft": 2700,
+      "sightings": 5091,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-08-13",
+      "unique_aircraft": 2726,
+      "sightings": 5180,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-08-14",
+      "unique_aircraft": 2784,
+      "sightings": 5191,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-08-15",
+      "unique_aircraft": 2334,
+      "sightings": 4461,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-08-16",
+      "unique_aircraft": 2680,
+      "sightings": 5009,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-08-17",
+      "unique_aircraft": 2658,
+      "sightings": 4994,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-08-18",
+      "unique_aircraft": 2531,
+      "sightings": 4793,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-08-19",
+      "unique_aircraft": 2741,
+      "sightings": 5092,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-08-20",
+      "unique_aircraft": 2742,
+      "sightings": 5281,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-08-21",
+      "unique_aircraft": 2634,
+      "sightings": 4941,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-08-22",
+      "unique_aircraft": 2296,
+      "sightings": 4297,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-08-23",
+      "unique_aircraft": 2504,
+      "sightings": 4650,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-08-24",
+      "unique_aircraft": 2468,
+      "sightings": 4621,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-08-25",
+      "unique_aircraft": 2500,
+      "sightings": 4661,
+      "snapshots": 1435
+    },
+    {
+      "day": "2026-08-26",
+      "unique_aircraft": 2641,
+      "sightings": 4937,
+      "snapshots": 1434
+    },
+    {
+      "day": "2026-08-27",
+      "unique_aircraft": 2828,
+      "sightings": 5292,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-08-28",
+      "unique_aircraft": 2721,
+      "sightings": 5184,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-08-29",
+      "unique_aircraft": 2189,
+      "sightings": 4226,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-08-30",
+      "unique_aircraft": 2411,
+      "sightings": 4616,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-08-31",
+      "unique_aircraft": 2526,
+      "sightings": 4786,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-09-01",
+      "unique_aircraft": 2619,
+      "sightings": 4961,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-02",
+      "unique_aircraft": 2716,
+      "sightings": 5041,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-03",
+      "unique_aircraft": 2765,
+      "sightings": 5199,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-04",
+      "unique_aircraft": 2911,
+      "sightings": 5354,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-09-05",
+      "unique_aircraft": 2242,
+      "sightings": 4212,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-06",
+      "unique_aircraft": 2157,
+      "sightings": 4063,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-07",
+      "unique_aircraft": 2568,
+      "sightings": 4742,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-08",
+      "unique_aircraft": 2684,
+      "sightings": 4969,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-09-09",
+      "unique_aircraft": 2667,
+      "sightings": 5009,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-10",
+      "unique_aircraft": 2637,
+      "sightings": 4835,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-11",
+      "unique_aircraft": 2915,
+      "sightings": 5522,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-12",
+      "unique_aircraft": 2359,
+      "sightings": 4391,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-13",
+      "unique_aircraft": 2852,
+      "sightings": 5241,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-09-14",
+      "unique_aircraft": 2820,
+      "sightings": 5180,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-09-15",
+      "unique_aircraft": 2794,
+      "sightings": 5191,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-09-16",
+      "unique_aircraft": 2708,
+      "sightings": 5116,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-17",
+      "unique_aircraft": 2859,
+      "sightings": 5377,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-09-18",
+      "unique_aircraft": 2105,
+      "sightings": 3315,
+      "snapshots": 1018
+    },
+    {
+      "day": "2026-09-19",
+      "unique_aircraft": 2415,
+      "sightings": 4623,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-20",
+      "unique_aircraft": 2747,
+      "sightings": 5013,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-21",
+      "unique_aircraft": 2541,
+      "sightings": 4695,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-22",
+      "unique_aircraft": 2634,
+      "sightings": 5006,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-09-23",
+      "unique_aircraft": 2697,
+      "sightings": 5079,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-24",
+      "unique_aircraft": 2997,
+      "sightings": 5659,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-09-25",
+      "unique_aircraft": 2812,
+      "sightings": 5275,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-26",
+      "unique_aircraft": 2342,
+      "sightings": 4408,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-09-27",
+      "unique_aircraft": 2716,
+      "sightings": 5025,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-09-28",
+      "unique_aircraft": 2602,
+      "sightings": 4819,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-09-29",
+      "unique_aircraft": 2680,
+      "sightings": 5087,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-09-30",
+      "unique_aircraft": 2478,
+      "sightings": 4596,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-10-01",
+      "unique_aircraft": 2270,
+      "sightings": 3904,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-10-02",
+      "unique_aircraft": 2506,
+      "sightings": 4585,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-10-03",
+      "unique_aircraft": 1761,
+      "sightings": 3390,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-04",
+      "unique_aircraft": 2355,
+      "sightings": 4312,
+      "snapshots": 1433
+    },
+    {
+      "day": "2026-10-05",
+      "unique_aircraft": 2762,
+      "sightings": 5255,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-06",
+      "unique_aircraft": 2834,
+      "sightings": 5352,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-07",
+      "unique_aircraft": 2866,
+      "sightings": 5441,
+      "snapshots": 1436
+    },
+    {
+      "day": "2026-10-08",
+      "unique_aircraft": 3092,
+      "sightings": 5765,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-10-09",
+      "unique_aircraft": 3072,
+      "sightings": 5686,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-10-10",
+      "unique_aircraft": 2515,
+      "sightings": 4884,
+      "snapshots": 1417
+    },
+    {
+      "day": "2026-10-11",
+      "unique_aircraft": 2673,
+      "sightings": 4969,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-12",
+      "unique_aircraft": 2891,
+      "sightings": 5307,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-13",
+      "unique_aircraft": 2851,
+      "sightings": 5284,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-14",
+      "unique_aircraft": 2676,
+      "sightings": 5081,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-10-15",
+      "unique_aircraft": 2671,
+      "sightings": 5036,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-10-16",
+      "unique_aircraft": 2746,
+      "sightings": 4966,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-10-17",
+      "unique_aircraft": 2529,
+      "sightings": 4850,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-10-18",
+      "unique_aircraft": 2186,
+      "sightings": 3566,
+      "snapshots": 1008
+    },
+    {
+      "day": "2026-10-20",
+      "unique_aircraft": 2574,
+      "sightings": 4887,
+      "snapshots": 970
+    },
+    {
+      "day": "2026-10-21",
+      "unique_aircraft": 2943,
+      "sightings": 5625,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-10-22",
+      "unique_aircraft": 3089,
+      "sightings": 5789,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-10-23",
+      "unique_aircraft": 3024,
+      "sightings": 5628,
+      "snapshots": 1437
+    },
+    {
+      "day": "2026-10-24",
+      "unique_aircraft": 2537,
+      "sightings": 4848,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-25",
+      "unique_aircraft": 2849,
+      "sightings": 5207,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-26",
+      "unique_aircraft": 2331,
+      "sightings": 3893,
+      "snapshots": 1035
+    },
+    {
+      "day": "2026-10-27",
+      "unique_aircraft": 2525,
+      "sightings": 4567,
+      "snapshots": 945
+    },
+    {
+      "day": "2026-10-28",
+      "unique_aircraft": 2882,
+      "sightings": 5346,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-29",
+      "unique_aircraft": 2891,
+      "sightings": 5391,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-30",
+      "unique_aircraft": 2662,
+      "sightings": 5046,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-10-31",
+      "unique_aircraft": 2017,
+      "sightings": 3741,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-11-01",
+      "unique_aircraft": 2441,
+      "sightings": 4550,
+      "snapshots": 1500
+    },
+    {
+      "day": "2026-11-02",
+      "unique_aircraft": 2619,
+      "sightings": 4937,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-03",
+      "unique_aircraft": 2360,
+      "sightings": 4360,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-04",
+      "unique_aircraft": 2755,
+      "sightings": 5230,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-05",
+      "unique_aircraft": 2971,
+      "sightings": 5651,
+      "snapshots": 1312
+    },
+    {
+      "day": "2026-11-06",
+      "unique_aircraft": 2811,
+      "sightings": 5211,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-07",
+      "unique_aircraft": 2386,
+      "sightings": 4466,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-11-08",
+      "unique_aircraft": 2709,
+      "sightings": 5045,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-09",
+      "unique_aircraft": 2689,
+      "sightings": 5090,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-10",
+      "unique_aircraft": 2708,
+      "sightings": 5113,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-11",
+      "unique_aircraft": 2807,
+      "sightings": 5284,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-12",
+      "unique_aircraft": 3021,
+      "sightings": 5587,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-13",
+      "unique_aircraft": 2351,
+      "sightings": 3754,
+      "snapshots": 1438
+    },
+    {
+      "day": "2026-11-14",
+      "unique_aircraft": 2337,
+      "sightings": 3890,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-15",
+      "unique_aircraft": 2293,
+      "sightings": 4049,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-16",
+      "unique_aircraft": 2772,
+      "sightings": 5177,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-17",
+      "unique_aircraft": 2727,
+      "sightings": 5162,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-18",
+      "unique_aircraft": 2771,
+      "sightings": 5282,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-19",
+      "unique_aircraft": 2879,
+      "sightings": 5515,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-20",
+      "unique_aircraft": 3045,
+      "sightings": 5731,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-21",
+      "unique_aircraft": 2599,
+      "sightings": 4893,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-22",
+      "unique_aircraft": 2547,
+      "sightings": 4739,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-23",
+      "unique_aircraft": 2614,
+      "sightings": 4972,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-24",
+      "unique_aircraft": 2565,
+      "sightings": 4853,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-25",
+      "unique_aircraft": 2737,
+      "sightings": 5177,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-26",
+      "unique_aircraft": 1577,
+      "sightings": 2396,
+      "snapshots": 1440
+    },
+    {
+      "day": "2026-11-27",
+      "unique_aircraft": 2439,
+      "sightings": 4650,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-28",
+      "unique_aircraft": 2611,
+      "sightings": 4910,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-11-29",
+      "unique_aircraft": 1701,
+      "sightings": 2453,
+      "snapshots": 838
+    },
+    {
+      "day": "2026-12-03",
+      "unique_aircraft": 2395,
+      "sightings": 4550,
+      "snapshots": 1357
+    },
+    {
+      "day": "2026-12-04",
+      "unique_aircraft": 2935,
+      "sightings": 5662,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-12-05",
+      "unique_aircraft": 1935,
+      "sightings": 3601,
+      "snapshots": 1439
+    },
+    {
+      "day": "2026-12-06",
+      "unique_aircraft": 1977,
+      "sightings": 3296,
+      "snapshots": 1090
+    }
+  ]
+}

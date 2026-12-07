@@ -1,0 +1,12 @@
+SamNet Radar
+Copyright 2025-2026 SamNet (https://www.samnet.dev | https://github.com/SamNet-dev/samnet-radar)
+
+This product includes software developed by SamNet-dev (sam@samnet.dev).
+
+Attribution Requirement:
+If you redistribute, host, fork, or build upon this software (or its UI/API),
+you MUST retain this NOTICE file and visibly credit SamNet Radar with a link to:
+  - https://www.samnet.dev/radar/
+  - https://github.com/SamNet-dev/samnet-radar
+
+The open DFW ADS-B dataset in `/data` is licensed under CC BY 4.0 (see `data/LICENSE-DATA.md`).

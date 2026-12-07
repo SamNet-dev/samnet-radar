@@ -1,0 +1,46 @@
+name: Sync Open DFW ADS-B Data
+
+on:
+  schedule:
+    # Daily at 06:15 UTC (00:15 America/Chicago CST / 01:15 CDT)
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-open-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch daily open datasets from SamNet Radar API
+        run: python scripts/sync_open_data.py
+
+      - name: Verify data integrity and CSV analyzer
+        run: |
+          python scripts/verify_sanitized.py
+          python examples/analyze_csv_pandas.py
+
+      - name: Commit updated open data if changed
+        run: |
+          git config user.name "SamNet-dev"
+          git config user.email "sam@samnet.dev"
+          if [ -n "$(git status --porcelain data/)" ]; then
+            git add data/
+            git commit -m "data: sync daily DFW ADS-B stats ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No changes in data/ to commit."
+          fi

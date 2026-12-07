@@ -1,0 +1,25 @@
+[Unit]
+Description=SamNet Radar FastAPI Service
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/samnet-radar/backend
+EnvironmentFile=/opt/samnet-radar/.env
+ExecStart=/opt/samnet-radar/venv/bin/uvicorn radar_api:app --host 127.0.0.1 --port 8099 --workers 1 --limit-concurrency 64 --timeout-keep-alive 15 --no-access-log
+Restart=always
+RestartSec=3
+
+# Lightweight edge resource guardrails (e.g. Raspberry Pi / 1GB VPS)
+MemoryHigh=192M
+MemoryMax=256M
+CPUQuota=60%
+TasksMax=32
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

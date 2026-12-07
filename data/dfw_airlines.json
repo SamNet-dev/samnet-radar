@@ -1,0 +1,1012 @@
+{
+  "attribution": {
+    "source": "SamNet Radar (https://www.samnet.dev/radar/)",
+    "repository": "https://github.com/SamNet-dev/samnet-radar",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "synced_at_utc": "2026-12-07T00:00:20Z",
+  "lifetime": [
+    {
+      "prefix": "AAL",
+      "count": 400265,
+      "unique_callsigns": 3811
+    },
+    {
+      "prefix": "SWA",
+      "count": 169898,
+      "unique_callsigns": 4594
+    },
+    {
+      "prefix": "ENY",
+      "count": 129504,
+      "unique_callsigns": 941
+    },
+    {
+      "prefix": "DAL",
+      "count": 77838,
+      "unique_callsigns": 1149
+    },
+    {
+      "prefix": "UAL",
+      "count": 74541,
+      "unique_callsigns": 2125
+    },
+    {
+      "prefix": "SKW",
+      "count": 56450,
+      "unique_callsigns": 1100
+    },
+    {
+      "prefix": "JIA",
+      "count": 41538,
+      "unique_callsigns": 586
+    },
+    {
+      "prefix": "FFT",
+      "count": 32406,
+      "unique_callsigns": 563
+    },
+    {
+      "prefix": "EJA",
+      "count": 32037,
+      "unique_callsigns": 768
+    },
+    {
+      "prefix": "LXJ",
+      "count": 17392,
+      "unique_callsigns": 358
+    },
+    {
+      "prefix": "FDX",
+      "count": 15703,
+      "unique_callsigns": 516
+    },
+    {
+      "prefix": "TRF",
+      "count": 14967,
+      "unique_callsigns": 49
+    },
+    {
+      "prefix": "UPS",
+      "count": 13538,
+      "unique_callsigns": 523
+    },
+    {
+      "prefix": "ASA",
+      "count": 13008,
+      "unique_callsigns": 376
+    },
+    {
+      "prefix": "ASH",
+      "count": 12854,
+      "unique_callsigns": 296
+    },
+    {
+      "prefix": "JBU",
+      "count": 8207,
+      "unique_callsigns": 341
+    },
+    {
+      "prefix": "JSX",
+      "count": 6940,
+      "unique_callsigns": 390
+    },
+    {
+      "prefix": "CXK",
+      "count": 6856,
+      "unique_callsigns": 143
+    },
+    {
+      "prefix": "SCX",
+      "count": 6756,
+      "unique_callsigns": 491
+    },
+    {
+      "prefix": "VOI",
+      "count": 6268,
+      "unique_callsigns": 119
+    },
+    {
+      "prefix": "UCA",
+      "count": 5680,
+      "unique_callsigns": 222
+    },
+    {
+      "prefix": "WJA",
+      "count": 4708,
+      "unique_callsigns": 181
+    },
+    {
+      "prefix": "ATN",
+      "count": 4684,
+      "unique_callsigns": 245
+    },
+    {
+      "prefix": "NKS",
+      "count": 4447,
+      "unique_callsigns": 233
+    },
+    {
+      "prefix": "ACA",
+      "count": 4149,
+      "unique_callsigns": 172
+    },
+    {
+      "prefix": "WNG",
+      "count": 3737,
+      "unique_callsigns": 39
+    },
+    {
+      "prefix": "VTE",
+      "count": 3522,
+      "unique_callsigns": 131
+    },
+    {
+      "prefix": "JRE",
+      "count": 3051,
+      "unique_callsigns": 94
+    },
+    {
+      "prefix": "FDY",
+      "count": 2757,
+      "unique_callsigns": 18
+    },
+    {
+      "prefix": "EJM",
+      "count": 2669,
+      "unique_callsigns": 197
+    },
+    {
+      "prefix": "JTL",
+      "count": 2580,
+      "unique_callsigns": 94
+    },
+    {
+      "prefix": "XSR",
+      "count": 2537,
+      "unique_callsigns": 35
+    },
+    {
+      "prefix": "MXY",
+      "count": 2398,
+      "unique_callsigns": 239
+    },
+    {
+      "prefix": "BSM",
+      "count": 2373,
+      "unique_callsigns": 19
+    },
+    {
+      "prefix": "AAY",
+      "count": 2250,
+      "unique_callsigns": 545
+    },
+    {
+      "prefix": "ABX",
+      "count": 2226,
+      "unique_callsigns": 114
+    },
+    {
+      "prefix": "KOW",
+      "count": 2189,
+      "unique_callsigns": 50
+    },
+    {
+      "prefix": "VIV",
+      "count": 2154,
+      "unique_callsigns": 46
+    },
+    {
+      "prefix": "LLN",
+      "count": 1895,
+      "unique_callsigns": 24
+    },
+    {
+      "prefix": "VJA",
+      "count": 1880,
+      "unique_callsigns": 80
+    },
+    {
+      "prefix": "NWX",
+      "count": 1770,
+      "unique_callsigns": 15
+    },
+    {
+      "prefix": "GTI",
+      "count": 1699,
+      "unique_callsigns": 384
+    },
+    {
+      "prefix": "QTR",
+      "count": 1624,
+      "unique_callsigns": 74
+    },
+    {
+      "prefix": "TWY",
+      "count": 1605,
+      "unique_callsigns": 180
+    },
+    {
+      "prefix": "WUP",
+      "count": 1567,
+      "unique_callsigns": 81
+    },
+    {
+      "prefix": "EVA",
+      "count": 1554,
+      "unique_callsigns": 19
+    },
+    {
+      "prefix": "BAW",
+      "count": 1467,
+      "unique_callsigns": 20
+    },
+    {
+      "prefix": "LYM",
+      "count": 1444,
+      "unique_callsigns": 39
+    },
+    {
+      "prefix": "YEL",
+      "count": 1427,
+      "unique_callsigns": 22
+    },
+    {
+      "prefix": "JTZ",
+      "count": 1384,
+      "unique_callsigns": 31
+    },
+    {
+      "prefix": "KAL",
+      "count": 1359,
+      "unique_callsigns": 22
+    },
+    {
+      "prefix": "FFL",
+      "count": 1315,
+      "unique_callsigns": 87
+    },
+    {
+      "prefix": "EPI",
+      "count": 1269,
+      "unique_callsigns": 10
+    },
+    {
+      "prefix": "JUS",
+      "count": 1264,
+      "unique_callsigns": 86
+    },
+    {
+      "prefix": "ROU",
+      "count": 1234,
+      "unique_callsigns": 68
+    },
+    {
+      "prefix": "CYO",
+      "count": 1201,
+      "unique_callsigns": 29
+    },
+    {
+      "prefix": "CPA",
+      "count": 1174,
+      "unique_callsigns": 31
+    },
+    {
+      "prefix": "QFA",
+      "count": 1150,
+      "unique_callsigns": 17
+    },
+    {
+      "prefix": "CNS",
+      "count": 1125,
+      "unique_callsigns": 189
+    },
+    {
+      "prefix": "SCM",
+      "count": 1124,
+      "unique_callsigns": 14
+    },
+    {
+      "prefix": "MRA",
+      "count": 1116,
+      "unique_callsigns": 39
+    },
+    {
+      "prefix": "AMX",
+      "count": 1116,
+      "unique_callsigns": 58
+    },
+    {
+      "prefix": "TAS",
+      "count": 1083,
+      "unique_callsigns": 6
+    },
+    {
+      "prefix": "LBQ",
+      "count": 1080,
+      "unique_callsigns": 19
+    },
+    {
+      "prefix": "THY",
+      "count": 1076,
+      "unique_callsigns": 28
+    },
+    {
+      "prefix": "TCN",
+      "count": 1062,
+      "unique_callsigns": 33
+    },
+    {
+      "prefix": "BVN",
+      "count": 1043,
+      "unique_callsigns": 19
+    },
+    {
+      "prefix": "VTM",
+      "count": 1039,
+      "unique_callsigns": 62
+    },
+    {
+      "prefix": "DCM",
+      "count": 989,
+      "unique_callsigns": 77
+    },
+    {
+      "prefix": "UAE",
+      "count": 970,
+      "unique_callsigns": 22
+    },
+    {
+      "prefix": "TAI",
+      "count": 952,
+      "unique_callsigns": 6
+    },
+    {
+      "prefix": "AMF",
+      "count": 936,
+      "unique_callsigns": 360
+    },
+    {
+      "prefix": "GJS",
+      "count": 923,
+      "unique_callsigns": 64
+    },
+    {
+      "prefix": "DLH",
+      "count": 857,
+      "unique_callsigns": 17
+    },
+    {
+      "prefix": "GTX",
+      "count": 835,
+      "unique_callsigns": 31
+    },
+    {
+      "prefix": "TOR",
+      "count": 791,
+      "unique_callsigns": 67
+    },
+    {
+      "prefix": "EUR",
+      "count": 767,
+      "unique_callsigns": 48
+    },
+    {
+      "prefix": "CAP",
+      "count": 742,
+      "unique_callsigns": 39
+    },
+    {
+      "prefix": "RPA",
+      "count": 729,
+      "unique_callsigns": 99
+    },
+    {
+      "prefix": "FIN",
+      "count": 703,
+      "unique_callsigns": 8
+    },
+    {
+      "prefix": "AFR",
+      "count": 692,
+      "unique_callsigns": 30
+    },
+    {
+      "prefix": "FRG",
+      "count": 675,
+      "unique_callsigns": 353
+    },
+    {
+      "prefix": "RAX",
+      "count": 649,
+      "unique_callsigns": 23
+    },
+    {
+      "prefix": "JAL",
+      "count": 645,
+      "unique_callsigns": 5
+    },
+    {
+      "prefix": "PAT",
+      "count": 643,
+      "unique_callsigns": 334
+    },
+    {
+      "prefix": "SCU",
+      "count": 638,
+      "unique_callsigns": 55
+    },
+    {
+      "prefix": "SBE",
+      "count": 635,
+      "unique_callsigns": 6
+    },
+    {
+      "prefix": "SLI",
+      "count": 628,
+      "unique_callsigns": 17
+    },
+    {
+      "prefix": "TIV",
+      "count": 599,
+      "unique_callsigns": 31
+    },
+    {
+      "prefix": "OUA",
+      "count": 590,
+      "unique_callsigns": 39
+    },
+    {
+      "prefix": "CAL",
+      "count": 588,
+      "unique_callsigns": 11
+    },
+    {
+      "prefix": "POE",
+      "count": 585,
+      "unique_callsigns": 15
+    },
+    {
+      "prefix": "IBE",
+      "count": 580,
+      "unique_callsigns": 21
+    },
+    {
+      "prefix": "ANA",
+      "count": 579,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "OAE",
+      "count": 572,
+      "unique_callsigns": 300
+    },
+    {
+      "prefix": "CMP",
+      "count": 551,
+      "unique_callsigns": 13
+    },
+    {
+      "prefix": "CSB",
+      "count": 544,
+      "unique_callsigns": 32
+    },
+    {
+      "prefix": "JAS",
+      "count": 537,
+      "unique_callsigns": 31
+    },
+    {
+      "prefix": "AJT",
+      "count": 537,
+      "unique_callsigns": 35
+    },
+    {
+      "prefix": "EDV",
+      "count": 535,
+      "unique_callsigns": 22
+    }
+  ],
+  "today": [
+    {
+      "prefix": "AAL",
+      "count": 758,
+      "unique_callsigns": 602
+    },
+    {
+      "prefix": "SWA",
+      "count": 362,
+      "unique_callsigns": 320
+    },
+    {
+      "prefix": "ENY",
+      "count": 261,
+      "unique_callsigns": 191
+    },
+    {
+      "prefix": "UAL",
+      "count": 176,
+      "unique_callsigns": 157
+    },
+    {
+      "prefix": "DAL",
+      "count": 157,
+      "unique_callsigns": 134
+    },
+    {
+      "prefix": "SKW",
+      "count": 148,
+      "unique_callsigns": 118
+    },
+    {
+      "prefix": "EJA",
+      "count": 94,
+      "unique_callsigns": 69
+    },
+    {
+      "prefix": "JIA",
+      "count": 84,
+      "unique_callsigns": 56
+    },
+    {
+      "prefix": "FFT",
+      "count": 66,
+      "unique_callsigns": 64
+    },
+    {
+      "prefix": "LXJ",
+      "count": 47,
+      "unique_callsigns": 38
+    },
+    {
+      "prefix": "ASA",
+      "count": 31,
+      "unique_callsigns": 29
+    },
+    {
+      "prefix": "ASH",
+      "count": 25,
+      "unique_callsigns": 24
+    },
+    {
+      "prefix": "FDX",
+      "count": 20,
+      "unique_callsigns": 18
+    },
+    {
+      "prefix": "JSX",
+      "count": 19,
+      "unique_callsigns": 18
+    },
+    {
+      "prefix": "UPS",
+      "count": 16,
+      "unique_callsigns": 13
+    },
+    {
+      "prefix": "TRF",
+      "count": 16,
+      "unique_callsigns": 12
+    },
+    {
+      "prefix": "WJA",
+      "count": 15,
+      "unique_callsigns": 13
+    },
+    {
+      "prefix": "VOI",
+      "count": 13,
+      "unique_callsigns": 9
+    },
+    {
+      "prefix": "JBU",
+      "count": 12,
+      "unique_callsigns": 12
+    },
+    {
+      "prefix": "UCA",
+      "count": 11,
+      "unique_callsigns": 11
+    },
+    {
+      "prefix": "GJS",
+      "count": 11,
+      "unique_callsigns": 9
+    },
+    {
+      "prefix": "ATN",
+      "count": 11,
+      "unique_callsigns": 11
+    },
+    {
+      "prefix": "ABX",
+      "count": 11,
+      "unique_callsigns": 10
+    },
+    {
+      "prefix": "VTE",
+      "count": 10,
+      "unique_callsigns": 9
+    },
+    {
+      "prefix": "SCX",
+      "count": 10,
+      "unique_callsigns": 10
+    },
+    {
+      "prefix": "XSR",
+      "count": 8,
+      "unique_callsigns": 6
+    },
+    {
+      "prefix": "MXY",
+      "count": 8,
+      "unique_callsigns": 6
+    },
+    {
+      "prefix": "JTL",
+      "count": 8,
+      "unique_callsigns": 7
+    },
+    {
+      "prefix": "TOR",
+      "count": 7,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "ACA",
+      "count": 7,
+      "unique_callsigns": 7
+    },
+    {
+      "prefix": "VXP",
+      "count": 6,
+      "unique_callsigns": 6
+    },
+    {
+      "prefix": "ROU",
+      "count": 6,
+      "unique_callsigns": 5
+    },
+    {
+      "prefix": "JTZ",
+      "count": 6,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "LYM",
+      "count": 5,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "GTI",
+      "count": 5,
+      "unique_callsigns": 5
+    },
+    {
+      "prefix": "FDY",
+      "count": 5,
+      "unique_callsigns": 5
+    },
+    {
+      "prefix": "WUP",
+      "count": 4,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "TCN",
+      "count": 4,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "POE",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "KOW",
+      "count": 4,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "KAL",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "JRE",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "ENJ",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "EJM",
+      "count": 4,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "DLH",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "CLX",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "AMX",
+      "count": 4,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "AAY",
+      "count": 4,
+      "unique_callsigns": 4
+    },
+    {
+      "prefix": "YEL",
+      "count": 3,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "VTM",
+      "count": 3,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "VIV",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "SVL",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "PWA",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "JUS",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "IBE",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "FFL",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "DIC",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "CSB",
+      "count": 3,
+      "unique_callsigns": 3
+    },
+    {
+      "prefix": "BTQ",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "ALL",
+      "count": 3,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "VTF",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "VOK",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "USC",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "UAE",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "TAI",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "SHE",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "RPA",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "QTR",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "OFT",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "JXA",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "JAS",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "GEC",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "FLE",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "FIN",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "EVA",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "CWG",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "CPA",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "CMP",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "BAX",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "AVA",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "ANA",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "AJT",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "AIP",
+      "count": 2,
+      "unique_callsigns": 2
+    },
+    {
+      "prefix": "AIH",
+      "count": 2,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "YQR",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "XBL",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "WMN",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "WCC",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "VNT",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "VLZ",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "VJT",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "VJA",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "ULA",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "TWY",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "TKM",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "SPA",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "SLH",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "SIS",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "SIA",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
+      "prefix": "SBE",
+      "count": 1,
+      "unique_callsigns": 1
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Ignore runtime databases, secrets, logs, and Python/Node build artifacts
+*.sqlite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.bak*
+*.log
+*.tmp
+.env
+.venv/
+__pycache__/
+*.pyc
+web/stats/data/
+.DS_Store
+Thumbs.db
