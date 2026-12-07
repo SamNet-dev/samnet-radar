@@ -4,7 +4,7 @@
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:00:20Z",
+  "synced_at_utc": "2026-12-07T00:01:34Z",
   "count": 350,
   "first_day": "2025-12-15",
   "last_day": "2026-12-06",
@@ -2105,9 +2105,9 @@
     },
     {
       "day": "2026-12-06",
-      "unique_aircraft": 1977,
-      "sightings": 3296,
-      "snapshots": 1090
+      "unique_aircraft": 1980,
+      "sightings": 3306,
+      "snapshots": 1091
     }
   ]
 }

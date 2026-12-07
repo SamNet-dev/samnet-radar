@@ -4,17 +4,17 @@
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:00:20Z",
+  "synced_at_utc": "2026-12-07T00:01:34Z",
   "lifetime": [
     {
       "type": "B738",
-      "count": 209460,
-      "total": 209460
+      "count": 209462,
+      "total": 209462
     },
     {
       "type": "A321",
-      "count": 135753,
-      "total": 135753
+      "count": 135754,
+      "total": 135754
     },
     {
       "type": "E75L",
@@ -23,8 +23,8 @@
     },
     {
       "type": "B38M",
-      "count": 103768,
-      "total": 103768
+      "count": 103769,
+      "total": 103769
     },
     {
       "type": "C172",
@@ -33,13 +33,13 @@
     },
     {
       "type": "B737",
-      "count": 62922,
-      "total": 62922
+      "count": 62923,
+      "total": 62923
     },
     {
       "type": "A21N",
-      "count": 58435,
-      "total": 58435
+      "count": 58436,
+      "total": 58436
     },
     {
       "type": "A319",
@@ -68,8 +68,8 @@
     },
     {
       "type": "CRJ9",
-      "count": 30114,
-      "total": 30114
+      "count": 30115,
+      "total": 30115
     },
     {
       "type": "B739",
@@ -410,8 +410,8 @@
   "today": [
     {
       "type": "B738",
-      "count": 464,
-      "total": 464
+      "count": 466,
+      "total": 466
     },
     {
       "type": "E75L",
@@ -420,18 +420,18 @@
     },
     {
       "type": "B38M",
-      "count": 244,
-      "total": 244
+      "count": 245,
+      "total": 245
     },
     {
       "type": "A321",
-      "count": 220,
-      "total": 220
+      "count": 221,
+      "total": 221
     },
     {
       "type": "B737",
-      "count": 131,
-      "total": 131
+      "count": 132,
+      "total": 132
     },
     {
       "type": "CRJ7",
@@ -445,8 +445,8 @@
     },
     {
       "type": "A21N",
-      "count": 107,
-      "total": 107
+      "count": 108,
+      "total": 108
     },
     {
       "type": "A320",
@@ -455,8 +455,8 @@
     },
     {
       "type": "CRJ9",
-      "count": 67,
-      "total": 67
+      "count": 68,
+      "total": 68
     },
     {
       "type": "B739",
@@ -724,6 +724,11 @@
       "total": 8
     },
     {
+      "type": "MD11",
+      "count": 7,
+      "total": 7
+    },
+    {
       "type": "FA50",
       "count": 7,
       "total": 7
@@ -765,11 +770,6 @@
     },
     {
       "type": "PA44",
-      "count": 6,
-      "total": 6
-    },
-    {
-      "type": "MD11",
       "count": 6,
       "total": 6
     },

@@ -4,16 +4,16 @@
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:00:20Z",
+  "synced_at_utc": "2026-12-07T00:01:34Z",
   "lifetime": [
     {
       "prefix": "AAL",
-      "count": 400265,
+      "count": 400267,
       "unique_callsigns": 3811
     },
     {
       "prefix": "SWA",
-      "count": 169898,
+      "count": 169899,
       "unique_callsigns": 4594
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "prefix": "JIA",
-      "count": 41538,
+      "count": 41539,
       "unique_callsigns": 586
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "prefix": "LXJ",
-      "count": 17392,
+      "count": 17393,
       "unique_callsigns": 358
     },
     {
@@ -510,12 +510,12 @@
   "today": [
     {
       "prefix": "AAL",
-      "count": 758,
+      "count": 760,
       "unique_callsigns": 602
     },
     {
       "prefix": "SWA",
-      "count": 362,
+      "count": 363,
       "unique_callsigns": 320
     },
     {
@@ -545,8 +545,8 @@
     },
     {
       "prefix": "JIA",
-      "count": 84,
-      "unique_callsigns": 56
+      "count": 85,
+      "unique_callsigns": 57
     },
     {
       "prefix": "FFT",
@@ -555,8 +555,8 @@
     },
     {
       "prefix": "LXJ",
-      "count": 47,
-      "unique_callsigns": 38
+      "count": 48,
+      "unique_callsigns": 39
     },
     {
       "prefix": "ASA",
