@@ -196,6 +196,6 @@ This project’s live telemetry feed and public API are hosted `"AS IS"` on a si
 
 <div align="center">
 
-Built with ❤️ in Dallas–Fort Worth by **[SamNet-dev](https://github.com/SamNet-dev)** · Live at **[samnet.dev/radar](https://www.samnet.dev/radar/)**
+Built with ❤️ by **[SamNet-dev](https://github.com/SamNet-dev)** · Live at **[samnet.dev/radar](https://www.samnet.dev/radar/)**
 
 </div>
