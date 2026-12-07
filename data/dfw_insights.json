@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-06T18:12:01-06:00",
+  "generated_at": "2026-12-07T13:04:04-06:00",
   "timezone": "America/Chicago",
   "hall_of_fame": {
     "tracking_since": "2025-12-15",
-    "days_logged": 350,
-    "total_snapshots": 485417,
-    "total_aircraft": 40951,
+    "days_logged": 351,
+    "total_snapshots": 486549,
+    "total_aircraft": 40969,
     "busiest_day": {
       "day": "2026-03-26",
       "unique_aircraft": 3319,
@@ -23,15 +23,15 @@
     "peak_hour_ct": {
       "hour": 12,
       "label": "12 PM",
-      "avg_unique": 424,
-      "hours_sampled": 4
+      "avg_unique": 439,
+      "hours_sampled": 5
     }
   },
   "fleet_loyalty": {
     "one_time": 5122,
-    "occasional": 17763,
-    "regular": 10008,
-    "frequent_locals": 8058
+    "occasional": 17762,
+    "regular": 10016,
+    "frequent_locals": 8069
   },
   "day_of_week": [
     {
@@ -66,8 +66,8 @@
     },
     {
       "dow": "Sun",
-      "avg_unique": 2537,
-      "days_sampled": 42
+      "avg_unique": 2532,
+      "days_sampled": 43
     }
   ],
   "monthly_trends": [
@@ -145,9 +145,9 @@
     },
     {
       "month": "2026-12",
-      "avg_unique": 2422,
+      "avg_unique": 2399,
       "max_unique": 2935,
-      "days_sampled": 3
+      "days_sampled": 4
     }
   ],
   "hour_of_day": [
@@ -155,79 +155,79 @@
       "hour": 0,
       "label": "12 AM",
       "avg_unique": 70,
-      "hours_sampled": 3
+      "hours_sampled": 4
     },
     {
       "hour": 1,
       "label": "1 AM",
-      "avg_unique": 32,
-      "hours_sampled": 4
+      "avg_unique": 33,
+      "hours_sampled": 5
     },
     {
       "hour": 2,
       "label": "2 AM",
-      "avg_unique": 34,
-      "hours_sampled": 4
+      "avg_unique": 35,
+      "hours_sampled": 5
     },
     {
       "hour": 3,
       "label": "3 AM",
-      "avg_unique": 38,
-      "hours_sampled": 4
+      "avg_unique": 37,
+      "hours_sampled": 5
     },
     {
       "hour": 4,
       "label": "4 AM",
-      "avg_unique": 36,
-      "hours_sampled": 4
+      "avg_unique": 33,
+      "hours_sampled": 5
     },
     {
       "hour": 5,
       "label": "5 AM",
-      "avg_unique": 65,
-      "hours_sampled": 4
+      "avg_unique": 61,
+      "hours_sampled": 5
     },
     {
       "hour": 6,
       "label": "6 AM",
-      "avg_unique": 131,
-      "hours_sampled": 4
+      "avg_unique": 132,
+      "hours_sampled": 5
     },
     {
       "hour": 7,
       "label": "7 AM",
-      "avg_unique": 266,
-      "hours_sampled": 4
+      "avg_unique": 265,
+      "hours_sampled": 5
     },
     {
       "hour": 8,
       "label": "8 AM",
-      "avg_unique": 364,
-      "hours_sampled": 4
+      "avg_unique": 363,
+      "hours_sampled": 5
     },
     {
       "hour": 9,
       "label": "9 AM",
-      "avg_unique": 368,
-      "hours_sampled": 4
+      "avg_unique": 381,
+      "hours_sampled": 5
     },
     {
       "hour": 10,
       "label": "10 AM",
-      "avg_unique": 417,
-      "hours_sampled": 4
+      "avg_unique": 437,
+      "hours_sampled": 5
     },
     {
       "hour": 11,
       "label": "11 AM",
-      "avg_unique": 411,
-      "hours_sampled": 4
+      "avg_unique": 429,
+      "hours_sampled": 5
     },
     {
       "hour": 12,
       "label": "12 PM",
-      "avg_unique": 424,
-      "hours_sampled": 4
+      "avg_unique": 439,
+      "hours_sampled": 5
     },
     {
       "hour": 13,
@@ -263,589 +263,589 @@
       "hour": 18,
       "label": "6 PM",
       "avg_unique": 330,
-      "hours_sampled": 3
+      "hours_sampled": 4
     },
     {
       "hour": 19,
       "label": "7 PM",
-      "avg_unique": 313,
-      "hours_sampled": 3
+      "avg_unique": 316,
+      "hours_sampled": 4
     },
     {
       "hour": 20,
       "label": "8 PM",
-      "avg_unique": 300,
-      "hours_sampled": 3
+      "avg_unique": 301,
+      "hours_sampled": 4
     },
     {
       "hour": 21,
       "label": "9 PM",
-      "avg_unique": 258,
-      "hours_sampled": 3
+      "avg_unique": 264,
+      "hours_sampled": 4
     },
     {
       "hour": 22,
       "label": "10 PM",
-      "avg_unique": 180,
-      "hours_sampled": 3
+      "avg_unique": 185,
+      "hours_sampled": 4
     },
     {
       "hour": 23,
       "label": "11 PM",
-      "avg_unique": 127,
-      "hours_sampled": 3
+      "avg_unique": 131,
+      "hours_sampled": 4
     }
   ],
   "special_sightings": [
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:12:01-06:00",
-      "reg": "N718AN",
-      "hex": "a999d2",
-      "type": "B77W",
-      "callsign": "AAL81",
-      "reason": "HEAVY_A5",
-      "alt_baro": 16325,
-      "gs_kt": 386.2
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T13:04:04-06:00",
+      "reg": "07-3872",
+      "hex": "ae1e48",
+      "type": "TEX2",
+      "callsign": "SMASH16",
+      "reason": "MILITARY",
+      "alt_baro": 11100,
+      "gs_kt": 211.1
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:12:01-06:00",
-      "reg": "TC-LLH",
-      "hex": "4bb188",
-      "type": "B789",
-      "callsign": "THY83J",
-      "reason": "HEAVY_A5",
-      "alt_baro": 24000,
-      "gs_kt": 304.6
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:10:02-06:00",
-      "reg": "D-AIGX",
-      "hex": "3c64f8",
-      "type": "A343",
-      "callsign": "DLH439",
-      "reason": "HEAVY_A5",
-      "alt_baro": 22150,
-      "gs_kt": 533.5
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:10:02-06:00",
-      "reg": "HL7420",
-      "hex": "71bc20",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T13:04:04-06:00",
+      "reg": "N454PA",
+      "hex": "a5823e",
       "type": "B744",
-      "callsign": "AIH242",
+      "callsign": "GTI8676",
       "reason": "HEAVY_A5",
-      "alt_baro": 3650,
-      "gs_kt": 157.0
+      "alt_baro": 25475,
+      "gs_kt": 476.8
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:08:02-06:00",
-      "reg": "N323CM",
-      "hex": "a379b3",
-      "type": "B763",
-      "callsign": "ABX5790",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T13:04:04-06:00",
+      "reg": "N851MK",
+      "hex": "abac2c",
+      "type": "B789",
+      "callsign": "AAL9787",
       "reason": "HEAVY_A5",
-      "alt_baro": 32000,
+      "alt_baro": 25000,
+      "gs_kt": 353.5
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T13:04:04-06:00",
+      "reg": "N772AN",
+      "hex": "aa7082",
+      "type": "B772",
+      "callsign": "",
+      "reason": "HEAVY_A5",
+      "alt_baro": null,
+      "gs_kt": null
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:57:01-06:00",
+      "reg": "N451PA",
+      "hex": "a57719",
+      "type": "B744",
+      "callsign": "GTI9451",
+      "reason": "HEAVY_A5",
+      "alt_baro": 40000,
+      "gs_kt": 381.8
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:55:01-06:00",
+      "reg": "63-8003",
+      "hex": "ae0139",
+      "type": "K35R",
+      "callsign": "",
+      "reason": "MILITARY",
+      "alt_baro": 21000,
+      "gs_kt": null
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:41:01-06:00",
+      "reg": "A6-EWA",
+      "hex": "896173",
+      "type": "B77L",
+      "callsign": "UAE4M",
+      "reason": "HEAVY_A5",
+      "alt_baro": 25525,
+      "gs_kt": 524.8
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:35:01-06:00",
+      "reg": "02-3636",
+      "hex": "ae1118",
+      "type": "TEX2",
+      "callsign": "RAVEN51",
+      "reason": "MILITARY",
+      "alt_baro": 9175,
+      "gs_kt": 214.6
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:34:02-06:00",
+      "reg": "66-8357",
+      "hex": "ae0079",
+      "type": "T38",
+      "callsign": "",
+      "reason": "MILITARY",
+      "alt_baro": 16325,
+      "gs_kt": 233.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:31:01-06:00",
+      "reg": "C-GMKS",
+      "hex": "c0656f",
+      "type": "B789",
+      "callsign": "WJA2200",
+      "reason": "HEAVY_A5",
+      "alt_baro": 37000,
+      "gs_kt": 570.5
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:30:02-06:00",
+      "reg": "02-3661",
+      "hex": "ae1130",
+      "type": "TEX2",
+      "callsign": "GHOST11",
+      "reason": "MILITARY",
+      "alt_baro": 11225,
+      "gs_kt": 216.1
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:26:02-06:00",
+      "reg": "66-8375",
+      "hex": "ae0087",
+      "type": "T38",
+      "callsign": "",
+      "reason": "MILITARY",
+      "alt_baro": null,
       "gs_kt": 383.3
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:07:01-06:00",
-      "reg": "N624FE",
-      "hex": "a8259b",
-      "type": "MD11",
-      "callsign": "FDX509",
-      "reason": "HEAVY_A5",
-      "alt_baro": 35950,
-      "gs_kt": 370.6
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:05:01-06:00",
-      "reg": "N278FE",
-      "hex": "a2c4b6",
-      "type": "B763",
-      "callsign": "FDX916",
-      "reason": "HEAVY_A5",
-      "alt_baro": 34025,
-      "gs_kt": 357.3
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:57:02-06:00",
-      "reg": "N105FE",
-      "hex": "a017c9",
-      "type": "B763",
-      "callsign": "FDX394",
-      "reason": "HEAVY_A5",
-      "alt_baro": 34025,
-      "gs_kt": 341.1
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:56:01-06:00",
-      "reg": "N319CM",
-      "hex": "a3687e",
-      "type": "B763",
-      "callsign": "AJT5768",
-      "reason": "HEAVY_A5",
-      "alt_baro": 4700,
-      "gs_kt": 255.0
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:52:01-06:00",
-      "reg": "N196FE",
-      "hex": "a17ef7",
-      "type": "B763",
-      "callsign": "FDX323",
-      "reason": "HEAVY_A5",
-      "alt_baro": 32025,
-      "gs_kt": 365.1
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:48:01-06:00",
-      "reg": "N857GT",
-      "hex": "abc201",
-      "type": "B748",
-      "callsign": "GTI8037",
-      "reason": "HEAVY_A5",
-      "alt_baro": 35000,
-      "gs_kt": 513.5
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:47:02-06:00",
-      "reg": "N522FE",
-      "hex": "a690de",
-      "type": "MD11",
-      "callsign": "FDX981",
-      "reason": "HEAVY_A5",
-      "alt_baro": 33925,
-      "gs_kt": 367.2
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:43:01-06:00",
-      "reg": "OH-LTO",
-      "hex": "461f08",
-      "type": "A333",
-      "callsign": "FIN20",
-      "reason": "HEAVY_A5",
-      "alt_baro": 25450,
-      "gs_kt": 527.5
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:38:01-06:00",
-      "reg": "N719AN",
-      "hex": "a99d89",
-      "type": "B77W",
-      "callsign": "AAL20",
-      "reason": "HEAVY_A5",
-      "alt_baro": 32975,
-      "gs_kt": 557.7
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:36:01-06:00",
-      "reg": "N572FE",
-      "hex": "a75659",
-      "type": "MD11",
-      "callsign": "FDX944",
-      "reason": "HEAVY_A5",
-      "alt_baro": 36000,
-      "gs_kt": 366.1
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:33:01-06:00",
-      "reg": "N789AN",
-      "hex": "aab202",
-      "type": "B772",
-      "callsign": "AAL36",
-      "reason": "HEAVY_A5",
-      "alt_baro": 24650,
-      "gs_kt": 501.6
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:31:01-06:00",
-      "reg": "N673FE",
-      "hex": "a8e75f",
-      "type": "A306",
-      "callsign": "FDX533",
-      "reason": "HEAVY_A5",
-      "alt_baro": 27100,
-      "gs_kt": 370.6
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:31:01-06:00",
-      "reg": "D-ABPP",
-      "hex": "3c4a10",
-      "type": "B789",
-      "callsign": "DLH469",
-      "reason": "HEAVY_A5",
-      "alt_baro": 35000,
-      "gs_kt": 617.1
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:30:02-06:00",
-      "reg": "A7-ANS",
-      "hex": "06a12f",
-      "type": "A35K",
-      "callsign": "QTR70E",
-      "reason": "HEAVY_A5",
-      "alt_baro": 3900,
-      "gs_kt": 164.0
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:23:01-06:00",
-      "reg": "N835AN",
-      "hex": "ab6afa",
-      "type": "B789",
-      "callsign": "AAL9782",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:12:01-06:00",
-      "reg": "N798AN",
-      "hex": "aad5ca",
-      "type": "B772",
-      "callsign": "AAL37",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:12:01-06:00",
-      "reg": "N859NW",
-      "hex": "abca08",
-      "type": "A332",
-      "callsign": "DAL446",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:02:01-06:00",
-      "reg": "N895FD",
-      "hex": "ac5868",
-      "type": "B77L",
-      "callsign": "FDX6031",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:56:01-06:00",
-      "reg": "N790AN",
-      "hex": "aab812",
-      "type": "B772",
-      "callsign": "AAL759",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:36:01-06:00",
-      "reg": "G-XWBF",
-      "hex": "4078dd",
-      "type": "A35K",
-      "callsign": "BAW8K",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:30:02-06:00",
-      "reg": "JY-BAG",
-      "hex": "740827",
-      "type": "B788",
-      "callsign": "RJA294",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:26:01-06:00",
-      "reg": "N727AN",
-      "hex": "a9bd9a",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:25:01-06:00",
+      "reg": "N723AN",
+      "hex": "a9aebe",
       "type": "B77W",
       "callsign": "AAL51",
       "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 6300,
+      "gs_kt": 237.1
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:26:01-06:00",
-      "reg": "61-0845",
-      "hex": "ae00b2",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:22:02-06:00",
+      "reg": "N530DN",
+      "hex": "a6b0c5",
+      "type": "",
+      "callsign": "DAL782",
+      "reason": "HEAVY_A5",
+      "alt_baro": 39000,
+      "gs_kt": 611.7
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:19:01-06:00",
+      "reg": "VH-ZNJ",
+      "hex": "7c806d",
+      "type": "B789",
+      "callsign": "QFA3",
+      "reason": "HEAVY_A5",
+      "alt_baro": 40975,
+      "gs_kt": 612.5
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:19:01-06:00",
+      "reg": "06-3829",
+      "hex": "ae172f",
+      "type": "TEX2",
+      "callsign": "BRONCO2",
+      "reason": "MILITARY",
+      "alt_baro": 7925,
+      "gs_kt": 216.8
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:12:02-06:00",
+      "reg": "165831",
+      "hex": "ae04d9",
+      "type": "B737",
+      "callsign": "CNV831",
+      "reason": "MILITARY",
+      "alt_baro": 3600,
+      "gs_kt": 225.9
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:09:01-06:00",
+      "reg": "N778AN",
+      "hex": "aa86cc",
+      "type": "B772",
+      "callsign": "AAL5",
+      "reason": "HEAVY_A5",
+      "alt_baro": 24050,
+      "gs_kt": 364.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:07:01-06:00",
+      "reg": "N71112",
+      "hex": "a9825a",
+      "type": "",
+      "callsign": "UAL7",
+      "reason": "HEAVY_A5",
+      "alt_baro": 31975,
+      "gs_kt": 477.2
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T12:06:01-06:00",
+      "reg": "04-3711",
+      "hex": "ae139d",
+      "type": "TEX2",
+      "callsign": "",
+      "reason": "MILITARY",
+      "alt_baro": 10725,
+      "gs_kt": 248.4
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:59:02-06:00",
+      "reg": "66-4351",
+      "hex": "ae0069",
       "type": "T38",
-      "callsign": "MADCT97",
+      "callsign": "",
       "reason": "MILITARY",
       "alt_baro": null,
       "gs_kt": null
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:23:01-06:00",
-      "reg": "B-LXN",
-      "hex": "789246",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:58:01-06:00",
+      "reg": "09-0017",
+      "hex": "ae4aea",
+      "type": "B752",
+      "callsign": "",
+      "reason": "MILITARY",
+      "alt_baro": 5425,
+      "gs_kt": null
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:53:01-06:00",
+      "reg": "01-3604",
+      "hex": "ae10f8",
+      "type": "TEX2",
+      "callsign": "BRONCO1",
+      "reason": "MILITARY",
+      "alt_baro": 10050,
+      "gs_kt": 216.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:52:01-06:00",
+      "reg": "17-5900",
+      "hex": "ae6473",
+      "type": "C30J",
+      "callsign": "ROPER91",
+      "reason": "MILITARY",
+      "alt_baro": 16450,
+      "gs_kt": 296.2
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:50:01-06:00",
+      "reg": "N793AN",
+      "hex": "aac337",
+      "type": "B772",
+      "callsign": "AAL123",
+      "reason": "HEAVY_A5",
+      "alt_baro": 23575,
+      "gs_kt": 377.2
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:47:01-06:00",
+      "reg": "N774AN",
+      "hex": "aa77f0",
+      "type": "B772",
+      "callsign": "AAL61",
+      "reason": "HEAVY_A5",
+      "alt_baro": 30000,
+      "gs_kt": 446.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:40:01-06:00",
+      "reg": "63-8207",
+      "hex": "ae00f6",
+      "type": "T38",
+      "callsign": "HUNT1",
+      "reason": "MILITARY",
+      "alt_baro": 20600,
+      "gs_kt": 477.2
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:40:01-06:00",
+      "reg": "N631FE",
+      "hex": "a841f5",
+      "type": "MD11",
+      "callsign": "FDX882",
+      "reason": "HEAVY_A5",
+      "alt_baro": 37025,
+      "gs_kt": 574.6
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:34:01-06:00",
+      "reg": "HL7206",
+      "hex": "71ba06",
+      "type": "B789",
+      "callsign": "KAL032",
+      "reason": "HEAVY_A5",
+      "alt_baro": 17175,
+      "gs_kt": 369.5
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:34:01-06:00",
+      "reg": "N233AZ",
+      "hex": "a213bd",
+      "type": "B763",
+      "callsign": "ATN6715",
+      "reason": "HEAVY_A5",
+      "alt_baro": 2600,
+      "gs_kt": 174.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:32:02-06:00",
+      "reg": "",
+      "hex": "af202d",
+      "type": "",
+      "callsign": "STGRY04",
+      "reason": "MILITARY",
+      "alt_baro": 15525,
+      "gs_kt": 255.9
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:30:02-06:00",
+      "reg": "B-16783",
+      "hex": "899124",
+      "type": "B77L",
+      "callsign": "EVA696",
+      "reason": "HEAVY_A5",
+      "alt_baro": 2625,
+      "gs_kt": 163.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:29:01-06:00",
+      "reg": "JA04WJ",
+      "hex": "84118c",
       "type": "A35K",
-      "callsign": "CPA891",
+      "callsign": "JAL11",
       "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 29425,
+      "gs_kt": 438.0
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T16:16:02-06:00",
-      "reg": "N74007",
-      "hex": "a9f502",
-      "type": "B772",
-      "callsign": "UAL160",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:28:02-06:00",
+      "reg": "84-24378",
+      "hex": "ae08fb",
+      "type": "BE20",
+      "callsign": "QUESO97",
+      "reason": "MILITARY",
+      "alt_baro": 20075,
+      "gs_kt": 158.9
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:53:01-06:00",
-      "reg": "N830AN",
-      "hex": "ab5867",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:25:02-06:00",
+      "reg": "JA836A",
+      "hex": "86d9d2",
       "type": "B789",
-      "callsign": "AAL128",
+      "callsign": "ANA113",
       "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 34000,
+      "gs_kt": 437.3
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:26:01-06:00",
-      "reg": "67-14919",
-      "hex": "ae0098",
-      "type": "T38",
-      "callsign": "JUTE15",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:23:02-06:00",
+      "reg": "84-24380",
+      "hex": "ae08fd",
+      "type": "BE20",
+      "callsign": "QUESO22",
       "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 15675,
+      "gs_kt": 204.5
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:22:01-06:00",
-      "reg": "65-10470",
-      "hex": "ae0057",
-      "type": "T38",
-      "callsign": "ALLY17",
-      "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:20:02-06:00",
-      "reg": "N881BK",
-      "hex": "ac21af",
-      "type": "B788",
-      "callsign": "AAL70",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:14:01-06:00",
-      "reg": "N775AN",
-      "hex": "aa7ba7",
-      "type": "B772",
-      "callsign": "AAL9748",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:12:01-06:00",
-      "reg": "66-8364",
-      "hex": "ae007e",
-      "type": "T38",
-      "callsign": "TORO62",
-      "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:09:02-06:00",
-      "reg": "D-AALG",
-      "hex": "3c4587",
-      "type": "B77L",
-      "callsign": "BOX468",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:08:02-06:00",
-      "reg": "LX-VCC",
-      "hex": "4d0102",
-      "type": "B748",
-      "callsign": "CLX5164",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:05:01-06:00",
-      "reg": "65-10459",
-      "hex": "ae0056",
-      "type": "T38",
-      "callsign": "TORO91",
-      "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:05:01-06:00",
-      "reg": "EC-MAA",
-      "hex": "344503",
-      "type": "A333",
-      "callsign": "IBE03TF",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:02:01-06:00",
-      "reg": "98-00010",
-      "hex": "080010",
-      "type": "C560",
-      "callsign": "PAT468",
-      "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T15:02:01-06:00",
-      "reg": "66-8372",
-      "hex": "ae0084",
-      "type": "T38",
-      "callsign": "TORO68",
-      "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:51:01-06:00",
-      "reg": "N859GT",
-      "hex": "abc96f",
-      "type": "B748",
-      "callsign": "GTI875",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:50:01-06:00",
-      "reg": "B-16782",
-      "hex": "899123",
-      "type": "B77L",
-      "callsign": "EVA643",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:50:01-06:00",
-      "reg": "N814AA",
-      "hex": "ab1839",
-      "type": "B788",
-      "callsign": "AAL71",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:48:01-06:00",
-      "reg": "C-GURP",
-      "hex": "c07b42",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:18:01-06:00",
+      "reg": "N822AN",
+      "hex": "ab3856",
       "type": "B789",
-      "callsign": "WJA2213",
+      "callsign": "AAL127",
       "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 20575,
+      "gs_kt": 444.0
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:44:01-06:00",
-      "reg": "N880BJ",
-      "hex": "ac1df7",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:18:01-06:00",
+      "reg": "84-00175",
+      "hex": "ae0631",
+      "type": "BE20",
+      "callsign": "PAT225",
+      "reason": "MILITARY",
+      "alt_baro": 24000,
+      "gs_kt": 207.5
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:17:02-06:00",
+      "reg": "JA822J",
+      "hex": "86d5be",
       "type": "B788",
-      "callsign": "AAL49",
+      "callsign": "TZP15",
       "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 36000,
+      "gs_kt": 457.6
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:33:01-06:00",
-      "reg": "N768AA",
-      "hex": "aa5f41",
-      "type": "B772",
-      "callsign": "AAL116",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:17:02-06:00",
+      "reg": "N5482H",
+      "hex": "a6f84a",
+      "type": "R66",
+      "callsign": "SGE62",
+      "reason": "MILITARY",
+      "alt_baro": 2925,
+      "gs_kt": 57.4
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:09:01-06:00",
-      "reg": "N864GT",
-      "hex": "abde5b",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:14:01-06:00",
+      "reg": "N828AA",
+      "hex": "ab4e94",
+      "type": "B789",
+      "callsign": "AAL281",
+      "reason": "HEAVY_A5",
+      "alt_baro": 29175,
+      "gs_kt": 462.1
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:13:01-06:00",
+      "reg": "N136FE",
+      "hex": "a091fd",
+      "type": "B763",
+      "callsign": "FDX400",
+      "reason": "HEAVY_A5",
+      "alt_baro": 37025,
+      "gs_kt": 571.2
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:11:01-06:00",
+      "reg": "N337AZ",
+      "hex": "a3afe8",
+      "type": "B763",
+      "callsign": "ATN3391",
+      "reason": "HEAVY_A5",
+      "alt_baro": 36000,
+      "gs_kt": 392.4
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T11:07:01-06:00",
+      "reg": "63-8230",
+      "hex": "ae14d7",
+      "type": "T38",
+      "callsign": "BUCKO1",
+      "reason": "MILITARY",
+      "alt_baro": 21500,
+      "gs_kt": 484.1
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T10:40:01-06:00",
+      "reg": "167925",
+      "hex": "ae1baa",
+      "type": "C30J",
+      "callsign": "RANGR92",
+      "reason": "MILITARY",
+      "alt_baro": 21975,
+      "gs_kt": 260.0
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T10:39:01-06:00",
+      "reg": "66-4357",
+      "hex": "ae00cc",
+      "type": "T38",
+      "callsign": "JAVET88",
+      "reason": "MILITARY",
+      "alt_baro": null,
+      "gs_kt": 375.7
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T10:38:02-06:00",
+      "reg": "N628UP",
+      "hex": "a835c5",
       "type": "B748",
-      "callsign": "GTI8066",
+      "callsign": "",
       "reason": "HEAVY_A5",
       "alt_baro": null,
       "gs_kt": null
     },
     {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:05:01-06:00",
-      "reg": "B-18718",
-      "hex": "899104",
-      "type": "B744",
-      "callsign": "CAL5253",
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T10:37:01-06:00",
+      "reg": "N155FE",
+      "hex": "a0dd44",
+      "type": "B763",
+      "callsign": "FDX424",
       "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
+      "alt_baro": 39000,
+      "gs_kt": 561.4
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T10:36:02-06:00",
+      "reg": "62-3641",
+      "hex": "ae00bf",
+      "type": "T38",
+      "callsign": "PULSAR1",
+      "reason": "MILITARY",
+      "alt_baro": 20700,
+      "gs_kt": 483.7
+    },
+    {
+      "day": "2026-12-07",
+      "seen_at": "2026-12-07T10:34:02-06:00",
+      "reg": "N78008",
+      "hex": "aa92ff",
+      "type": "B772",
+      "callsign": "UAL253",
+      "reason": "HEAVY_A5",
+      "alt_baro": 32000,
+      "gs_kt": 413.7
     }
   ],
   "coverage_polar": [
@@ -859,22 +859,22 @@
     {
       "sector": 1,
       "bearing_deg": 15,
-      "max_nm": 137.2,
-      "best_reg": "N38443",
-      "best_alt": 34000
+      "max_nm": 163.7,
+      "best_reg": "N987AM",
+      "best_alt": 37000
     },
     {
       "sector": 2,
       "bearing_deg": 30,
-      "max_nm": 141.5,
-      "best_reg": "C-GUWS",
-      "best_alt": 36000
+      "max_nm": 153.9,
+      "best_reg": "N742PS",
+      "best_alt": 34925
     },
     {
       "sector": 3,
       "bearing_deg": 45,
-      "max_nm": 169.7,
-      "best_reg": "N551DT",
+      "max_nm": 184.9,
+      "best_reg": "N543UW",
       "best_alt": 35000
     },
     {
@@ -887,72 +887,72 @@
     {
       "sector": 5,
       "bearing_deg": 75,
-      "max_nm": 116.2,
-      "best_reg": "N7875A",
+      "max_nm": 157.4,
+      "best_reg": "N999MK",
       "best_alt": null
     },
     {
       "sector": 6,
       "bearing_deg": 90,
-      "max_nm": 123.5,
-      "best_reg": "N213NN",
-      "best_alt": 31025
+      "max_nm": 137.0,
+      "best_reg": "N824AW",
+      "best_alt": 35000
     },
     {
       "sector": 7,
       "bearing_deg": 105,
-      "max_nm": 120.9,
-      "best_reg": "N774GT",
+      "max_nm": 139.5,
+      "best_reg": "N318JS",
       "best_alt": null
     },
     {
       "sector": 8,
       "bearing_deg": 120,
-      "max_nm": 109.9,
-      "best_reg": "N849QS",
-      "best_alt": 41000
+      "max_nm": 132.8,
+      "best_reg": "A1A4E3",
+      "best_alt": null
     },
     {
       "sector": 9,
       "bearing_deg": 135,
-      "max_nm": 91.9,
-      "best_reg": "N849QS",
-      "best_alt": 41000
+      "max_nm": 114.8,
+      "best_reg": "N318JS",
+      "best_alt": 45000
     },
     {
       "sector": 10,
       "bearing_deg": 150,
-      "max_nm": 78.6,
-      "best_reg": "XA-MFM",
-      "best_alt": 34000
+      "max_nm": 109.9,
+      "best_reg": "N384FR",
+      "best_alt": 31075
     },
     {
       "sector": 11,
       "bearing_deg": 165,
-      "max_nm": 83.6,
-      "best_reg": "N261BZ",
-      "best_alt": null
+      "max_nm": 113.8,
+      "best_reg": "XA-VCB",
+      "best_alt": 36000
     },
     {
       "sector": 12,
       "bearing_deg": 180,
-      "max_nm": 108.6,
-      "best_reg": "N524VL",
+      "max_nm": 126.3,
+      "best_reg": "XA-VCB",
       "best_alt": null
     },
     {
       "sector": 13,
       "bearing_deg": 195,
-      "max_nm": 76.4,
-      "best_reg": "N805FT",
-      "best_alt": 39950
+      "max_nm": 83.5,
+      "best_reg": "N952NN",
+      "best_alt": 34000
     },
     {
       "sector": 14,
       "bearing_deg": 210,
-      "max_nm": 81.5,
-      "best_reg": "N805FT",
-      "best_alt": null
+      "max_nm": 88.1,
+      "best_reg": "N279FX",
+      "best_alt": 43000
     },
     {
       "sector": 15,
@@ -971,16 +971,16 @@
     {
       "sector": 17,
       "bearing_deg": 255,
-      "max_nm": 81.8,
-      "best_reg": "N606SK",
-      "best_alt": 28000
+      "max_nm": 106.1,
+      "best_reg": "N579UW",
+      "best_alt": 30000
     },
     {
       "sector": 18,
       "bearing_deg": 270,
-      "max_nm": 96.7,
-      "best_reg": "N357NB",
-      "best_alt": 32000
+      "max_nm": 97.2,
+      "best_reg": "N906AA",
+      "best_alt": null
     },
     {
       "sector": 19,
@@ -992,22 +992,22 @@
     {
       "sector": 20,
       "bearing_deg": 300,
-      "max_nm": 113.8,
-      "best_reg": "N17363",
+      "max_nm": 139.4,
+      "best_reg": "N24508",
       "best_alt": null
     },
     {
       "sector": 21,
       "bearing_deg": 315,
-      "max_nm": 147.4,
-      "best_reg": "N618PB",
-      "best_alt": 45000
+      "max_nm": 182.7,
+      "best_reg": "N375DN",
+      "best_alt": null
     },
     {
       "sector": 22,
       "bearing_deg": 330,
-      "max_nm": 173.9,
-      "best_reg": "N24568",
+      "max_nm": 183.0,
+      "best_reg": "N708FR",
       "best_alt": null
     },
     {
@@ -1085,5 +1085,5 @@
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:12:37Z"
+  "synced_at_utc": "2026-12-07T19:06:15Z"
 }

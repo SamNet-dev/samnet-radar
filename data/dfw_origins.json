@@ -2,7 +2,7 @@
   "lifetime": [
     {
       "country": "USA",
-      "count": 37702,
+      "count": 37719,
       "pct": 92.1
     },
     {
@@ -62,7 +62,7 @@
     },
     {
       "country": "South Korea",
-      "count": 59,
+      "count": 60,
       "pct": 0.1
     },
     {
@@ -314,32 +314,22 @@
   "daily": [
     {
       "country": "USA",
-      "count": 1922,
-      "pct": 96.1
+      "count": 1594,
+      "pct": 97.2
     },
     {
       "country": "Canada",
-      "count": 29,
-      "pct": 1.5
+      "count": 16,
+      "pct": 1.0
     },
     {
       "country": "Mexico",
-      "count": 14,
+      "count": 11,
       "pct": 0.7
     },
     {
-      "country": "Germany",
-      "count": 5,
-      "pct": 0.3
-    },
-    {
-      "country": "South Korea",
+      "country": "Japan",
       "count": 4,
-      "pct": 0.2
-    },
-    {
-      "country": "Intl",
-      "count": 3,
       "pct": 0.2
     },
     {
@@ -358,28 +348,8 @@
       "pct": 0.1
     },
     {
-      "country": "Panama",
+      "country": "South Korea",
       "count": 2,
-      "pct": 0.1
-    },
-    {
-      "country": "Luxembourg",
-      "count": 2,
-      "pct": 0.1
-    },
-    {
-      "country": "Australia",
-      "count": 2,
-      "pct": 0.1
-    },
-    {
-      "country": "Guernsey",
-      "count": 1,
-      "pct": 0.1
-    },
-    {
-      "country": "Singapore",
-      "count": 1,
       "pct": 0.1
     },
     {
@@ -388,37 +358,32 @@
       "pct": 0.1
     },
     {
-      "country": "Spain",
+      "country": "Ireland",
       "count": 1,
       "pct": 0.1
     },
     {
-      "country": "UK",
+      "country": "Colombia",
       "count": 1,
       "pct": 0.1
     },
     {
-      "country": "Japan",
+      "country": "Panama",
       "count": 1,
       "pct": 0.1
     },
     {
-      "country": "Jordan",
-      "count": 1,
-      "pct": 0.1
-    },
-    {
-      "country": "Austria",
-      "count": 1,
-      "pct": 0.1
-    },
-    {
-      "country": "Finland",
+      "country": "Luxembourg",
       "count": 1,
       "pct": 0.1
     },
     {
       "country": "Turkey",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Australia",
       "count": 1,
       "pct": 0.1
     }
@@ -426,34 +391,24 @@
   "snapshot": [
     {
       "country": "USA",
-      "count": 76,
-      "pct": 93.8
+      "count": 118,
+      "pct": 99.2
     },
     {
       "country": "Canada",
-      "count": 3,
-      "pct": 3.7
-    },
-    {
-      "country": "Turkey",
       "count": 1,
-      "pct": 1.2
-    },
-    {
-      "country": "Mexico",
-      "count": 1,
-      "pct": 1.2
+      "pct": 0.8
     }
   ],
-  "generated_at": "2026-12-06T18:12:01-06:00",
-  "today": "2026-12-06",
-  "lifetime_unique": 40951,
-  "daily_unique": 1999,
-  "snapshot_unique": 81,
+  "generated_at": "2026-12-07T13:06:01-06:00",
+  "today": "2026-12-07",
+  "lifetime_unique": 40969,
+  "daily_unique": 1640,
+  "snapshot_unique": 119,
   "attribution": {
     "source": "SamNet Radar (https://www.samnet.dev/radar/)",
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:12:37Z"
+  "synced_at_utc": "2026-12-07T19:06:15Z"
 }
