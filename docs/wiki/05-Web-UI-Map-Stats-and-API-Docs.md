@@ -21,9 +21,9 @@ sudo chown -R www-data:www-data /var/www/html/radar
 Check these places if you are hosting under your own domain (not `samnet.dev`):
 
 1. **In `web/radar/index.html`:**
-   - Update `STATION_LAT` / `STATION_LON` to center the Leaflet map over your city/airport.
-   - Make sure your `aircraft.json` feed URL matches the Nginx proxy route (`/radar-data/aircraft.json` or `/radar/data/aircraft.json`).
-   - Update `<title>`, meta tags, and the **Home** button link.
+   - Update `DFW_LAT` / `DFW_LON` (around line 1159) to center the Leaflet map, range rings, distance calculations, and local forecast widget over your station coordinates.
+   - Verify `AIRCRAFT_URL` matches your Nginx proxy route (defaults to `"/radar-data/aircraft.json"`).
+   - Update `<title>`, meta tags, and the bottom-left **Home** button link.
 2. **In `web/stats/index.html` & `web/api-docs/index.html`:**
    - Replace `https://www.samnet.dev` URLs in code snippets / SEO tags with your domain, or keep relative `/radar/api/...` endpoints.
 3. **Attribution Requirement (Apache-2.0 + `NOTICE`):**

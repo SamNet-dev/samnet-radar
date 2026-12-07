@@ -50,7 +50,6 @@ limit_conn_zone $binary_remote_addr zone=radar_api_conn:10m;
 2. Inside your HTTPS `server { ... }` block (for example `/etc/nginx/sites-available/samnet`), add:
 
 ```nginx
-error_page 429 = @radar_429;
 location @radar_429 {
     default_type application/json;
     add_header Access-Control-Allow-Origin "*" always;
@@ -59,31 +58,37 @@ location @radar_429 {
 }
 
 location ^~ /radar/api/ {
+    error_page 429 = @radar_429;
     limit_req zone=radar_api_ip burst=15 nodelay;
     limit_req_status 429;
     limit_conn radar_api_conn 10;
     limit_conn_status 429;
 
-    proxy_pass http://127.0.0.1:8099;
+    # IMPORTANT: Keep the trailing slash (/) so Nginx strips /radar/api/ when forwarding to FastAPI
+    proxy_pass http://127.0.0.1:8099/;
     proxy_http_version 1.1;
     proxy_set_header Host $host;
     proxy_set_header X-Real-IP $remote_addr;
     proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     proxy_set_header X-Forwarded-Proto $scheme;
     proxy_read_timeout 15s;
+    add_header Cache-Control "no-store" always;
 }
 
-# Proxy live aircraft.json from your Pi Zero without exposing its LAN IP publicly
-location = /radar-data/aircraft.json {
-    proxy_pass http://<PI-ZERO-IP>/tar1090/data/aircraft.json;
+# Proxy live aircraft.json / receiver.json from your Pi Zero without exposing its LAN IP publicly
+location /radar-data/ {
+    proxy_pass http://<PI-ZERO-IP>/tar1090/data/;
     proxy_http_version 1.1;
-    add_header Cache-Control "no-store";
+    proxy_buffering off;
+    add_header Cache-Control "no-store" always;
 }
 
+location = /radar { return 301 /radar/; }
 location ^~ /radar/ {
     alias /var/www/html/radar/;
     index index.html;
     try_files $uri $uri/ =404;
+    add_header Cache-Control "no-store" always;
 }
 ```
 

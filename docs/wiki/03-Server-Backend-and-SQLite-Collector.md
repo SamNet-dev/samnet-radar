@@ -11,6 +11,8 @@ You can run this on the **same Raspberry Pi (Pi 4/5)** or on a **separate Linux 
 ```bash
 sudo mkdir -p /opt/samnet-radar /var/www/html/radar/stats/data /var/backups/samnet-radar
 sudo chown -R $USER:$USER /opt/samnet-radar
+sudo touch /var/log/samnet-radar-stats.log
+sudo chown www-data:www-data /var/log/samnet-radar-stats.log /var/backups/samnet-radar
 
 git clone https://github.com/SamNet-dev/samnet-radar.git /opt/samnet-radar
 cd /opt/samnet-radar
@@ -79,11 +81,11 @@ If everything worked cleanly:
 
 ## Step 4: Automate Every Minute + Daily Hot Backup
 
-Look at `deploy/crontab.example` and install it into `/etc/cron.d/samnet-radar`:
+Look at `deploy/crontab.example` and install it into `/etc/cron.d/samnet-radar` (running as `www-data` so both the cron collector and API service share SQLite WAL permissions seamlessly):
 
 ```ini
-* * * * * root flock -n /run/samnet-radar-stats.lock bash -c 'set -a && source /opt/samnet-radar/.env && set +a && /opt/samnet-radar/venv/bin/python /opt/samnet-radar/backend/radar_stats.py >> /var/log/samnet-radar-stats.log 2>&1'
-15 3 * * * root sqlite3 /opt/samnet-radar/data/radar_stats.sqlite3 ".backup '/var/backups/samnet-radar/radar_stats-$(date +\%F).sqlite3'" && find /var/backups/samnet-radar -name '*.sqlite3' -mtime +14 -delete
+* * * * * www-data flock -n /run/samnet-radar-stats.lock bash -c 'set -a && source /opt/samnet-radar/.env && set +a && /opt/samnet-radar/venv/bin/python /opt/samnet-radar/backend/radar_stats.py >> /var/log/samnet-radar-stats.log 2>&1'
+15 3 * * * www-data sqlite3 /opt/samnet-radar/data/radar_stats.sqlite3 ".backup '/var/backups/samnet-radar/radar_stats-$(date +\%F).sqlite3'" && find /var/backups/samnet-radar -name '*.sqlite3' -mtime +14 -delete
 ```
 
 **Why `flock -n` matters:** If an SD card hiccups or your Pi takes 65 seconds once, `flock` prevents two cron jobs from piling up and locking SQLite.
