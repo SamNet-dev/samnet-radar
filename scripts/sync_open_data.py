@@ -109,10 +109,36 @@ def main() -> int:
         },
     )
 
+    leaderboard_raw = fetch_json("leaderboard?limit=500")
+    top_aircraft = leaderboard_raw.get("aircraft", [])
+    top_fields = ["rank", "reg", "type", "hex", "seen_count", "seen_buckets", "first_seen", "last_seen", "is_new"]
+    with (DATA_DIR / "dfw_top_aircraft.csv").open("w", encoding="utf-8", newline="\n") as f:
+        writer = csv.DictWriter(f, fieldnames=top_fields, lineterminator="\n")
+        writer.writeheader()
+        for ac in top_aircraft:
+            writer.writerow({k: ac.get(k, "") for k in top_fields})
+
+    write_json(
+        DATA_DIR / "dfw_top_aircraft.json",
+        {
+            "attribution": ATTRIBUTION,
+            "synced_at_utc": synced_at,
+            "count": len(top_aircraft),
+            "aircraft": top_aircraft,
+        },
+    )
+
+    origins_raw = fetch_json("origins")
+    origins_raw["attribution"] = ATTRIBUTION
+    origins_raw["synced_at_utc"] = synced_at
+    write_json(DATA_DIR / "dfw_origins.json", origins_raw)
+
     print(
         f"Synced {len(clean_rows)} days ({clean_rows[0]['day']} -> {clean_rows[-1]['day']}), "
         f"{len(airlines_life.get('airlines', []))} lifetime airlines, "
-        f"{len(types_life.get('types', []))} lifetime types into {DATA_DIR}"
+        f"{len(types_life.get('types', []))} lifetime types, "
+        f"{len(top_aircraft)} top aircraft, "
+        f"{len(origins_raw.get('lifetime', []))} registration countries into {DATA_DIR}"
     )
     return 0
 

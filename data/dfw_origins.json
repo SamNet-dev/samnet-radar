@@ -1,0 +1,459 @@
+{
+  "lifetime": [
+    {
+      "country": "USA",
+      "count": 37702,
+      "pct": 92.1
+    },
+    {
+      "country": "Canada",
+      "count": 878,
+      "pct": 2.1
+    },
+    {
+      "country": "Mexico",
+      "count": 643,
+      "pct": 1.6
+    },
+    {
+      "country": "Intl",
+      "count": 220,
+      "pct": 0.5
+    },
+    {
+      "country": "Germany",
+      "count": 164,
+      "pct": 0.4
+    },
+    {
+      "country": "UK",
+      "count": 120,
+      "pct": 0.3
+    },
+    {
+      "country": "France",
+      "count": 110,
+      "pct": 0.3
+    },
+    {
+      "country": "Turkey",
+      "count": 94,
+      "pct": 0.2
+    },
+    {
+      "country": "Panama",
+      "count": 81,
+      "pct": 0.2
+    },
+    {
+      "country": "Qatar",
+      "count": 74,
+      "pct": 0.2
+    },
+    {
+      "country": "UAE",
+      "count": 69,
+      "pct": 0.2
+    },
+    {
+      "country": "China",
+      "count": 69,
+      "pct": 0.2
+    },
+    {
+      "country": "South Korea",
+      "count": 59,
+      "pct": 0.1
+    },
+    {
+      "country": "Japan",
+      "count": 58,
+      "pct": 0.1
+    },
+    {
+      "country": "Netherlands",
+      "count": 56,
+      "pct": 0.1
+    },
+    {
+      "country": "Australia",
+      "count": 41,
+      "pct": 0.1
+    },
+    {
+      "country": "Hong Kong",
+      "count": 39,
+      "pct": 0.1
+    },
+    {
+      "country": "Spain",
+      "count": 39,
+      "pct": 0.1
+    },
+    {
+      "country": "Luxembourg",
+      "count": 35,
+      "pct": 0.1
+    },
+    {
+      "country": "Jamaica",
+      "count": 34,
+      "pct": 0.1
+    },
+    {
+      "country": "Brazil",
+      "count": 32,
+      "pct": 0.1
+    },
+    {
+      "country": "Argentina",
+      "count": 28,
+      "pct": 0.1
+    },
+    {
+      "country": "Guernsey",
+      "count": 27,
+      "pct": 0.1
+    },
+    {
+      "country": "Isle of Man",
+      "count": 27,
+      "pct": 0.1
+    },
+    {
+      "country": "Austria",
+      "count": 23,
+      "pct": 0.1
+    },
+    {
+      "country": "Finland",
+      "count": 23,
+      "pct": 0.1
+    },
+    {
+      "country": "Colombia",
+      "count": 16,
+      "pct": 0.0
+    },
+    {
+      "country": "Portugal",
+      "count": 15,
+      "pct": 0.0
+    },
+    {
+      "country": "New Zealand",
+      "count": 14,
+      "pct": 0.0
+    },
+    {
+      "country": "Switzerland",
+      "count": 13,
+      "pct": 0.0
+    },
+    {
+      "country": "Singapore",
+      "count": 12,
+      "pct": 0.0
+    },
+    {
+      "country": "Ukraine",
+      "count": 11,
+      "pct": 0.0
+    },
+    {
+      "country": "Dominican Rep",
+      "count": 9,
+      "pct": 0.0
+    },
+    {
+      "country": "Ethiopia",
+      "count": 8,
+      "pct": 0.0
+    },
+    {
+      "country": "Bermuda",
+      "count": 8,
+      "pct": 0.0
+    },
+    {
+      "country": "Chile",
+      "count": 7,
+      "pct": 0.0
+    },
+    {
+      "country": "Ireland",
+      "count": 7,
+      "pct": 0.0
+    },
+    {
+      "country": "Jordan",
+      "count": 7,
+      "pct": 0.0
+    },
+    {
+      "country": "Nicaragua",
+      "count": 6,
+      "pct": 0.0
+    },
+    {
+      "country": "Belgium",
+      "count": 6,
+      "pct": 0.0
+    },
+    {
+      "country": "Aruba",
+      "count": 6,
+      "pct": 0.0
+    },
+    {
+      "country": "Morocco",
+      "count": 5,
+      "pct": 0.0
+    },
+    {
+      "country": "Italy",
+      "count": 5,
+      "pct": 0.0
+    },
+    {
+      "country": "Iceland",
+      "count": 5,
+      "pct": 0.0
+    },
+    {
+      "country": "Guatemala",
+      "count": 5,
+      "pct": 0.0
+    },
+    {
+      "country": "Vietnam",
+      "count": 5,
+      "pct": 0.0
+    },
+    {
+      "country": "India",
+      "count": 5,
+      "pct": 0.0
+    },
+    {
+      "country": "Nigeria",
+      "count": 4,
+      "pct": 0.0
+    },
+    {
+      "country": "Denmark",
+      "count": 4,
+      "pct": 0.0
+    },
+    {
+      "country": "Poland",
+      "count": 4,
+      "pct": 0.0
+    },
+    {
+      "country": "Israel",
+      "count": 3,
+      "pct": 0.0
+    },
+    {
+      "country": "Venezuela",
+      "count": 3,
+      "pct": 0.0
+    },
+    {
+      "country": "Hungary",
+      "count": 2,
+      "pct": 0.0
+    },
+    {
+      "country": "Czech Republic",
+      "count": 2,
+      "pct": 0.0
+    },
+    {
+      "country": "Sweden",
+      "count": 2,
+      "pct": 0.0
+    },
+    {
+      "country": "Barbados",
+      "count": 1,
+      "pct": 0.0
+    },
+    {
+      "country": "Bahrain",
+      "count": 1,
+      "pct": 0.0
+    },
+    {
+      "country": "Bahamas",
+      "count": 1,
+      "pct": 0.0
+    },
+    {
+      "country": "Peru",
+      "count": 1,
+      "pct": 0.0
+    },
+    {
+      "country": "Philippines",
+      "count": 1,
+      "pct": 0.0
+    },
+    {
+      "country": "Latvia",
+      "count": 1,
+      "pct": 0.0
+    },
+    {
+      "country": "South Africa",
+      "count": 1,
+      "pct": 0.0
+    }
+  ],
+  "daily": [
+    {
+      "country": "USA",
+      "count": 1922,
+      "pct": 96.1
+    },
+    {
+      "country": "Canada",
+      "count": 29,
+      "pct": 1.5
+    },
+    {
+      "country": "Mexico",
+      "count": 14,
+      "pct": 0.7
+    },
+    {
+      "country": "Germany",
+      "count": 5,
+      "pct": 0.3
+    },
+    {
+      "country": "South Korea",
+      "count": 4,
+      "pct": 0.2
+    },
+    {
+      "country": "Intl",
+      "count": 3,
+      "pct": 0.2
+    },
+    {
+      "country": "Qatar",
+      "count": 2,
+      "pct": 0.1
+    },
+    {
+      "country": "China",
+      "count": 2,
+      "pct": 0.1
+    },
+    {
+      "country": "Hong Kong",
+      "count": 2,
+      "pct": 0.1
+    },
+    {
+      "country": "Panama",
+      "count": 2,
+      "pct": 0.1
+    },
+    {
+      "country": "Luxembourg",
+      "count": 2,
+      "pct": 0.1
+    },
+    {
+      "country": "Australia",
+      "count": 2,
+      "pct": 0.1
+    },
+    {
+      "country": "Guernsey",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Singapore",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "UAE",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Spain",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "UK",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Japan",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Jordan",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Austria",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Finland",
+      "count": 1,
+      "pct": 0.1
+    },
+    {
+      "country": "Turkey",
+      "count": 1,
+      "pct": 0.1
+    }
+  ],
+  "snapshot": [
+    {
+      "country": "USA",
+      "count": 76,
+      "pct": 93.8
+    },
+    {
+      "country": "Canada",
+      "count": 3,
+      "pct": 3.7
+    },
+    {
+      "country": "Turkey",
+      "count": 1,
+      "pct": 1.2
+    },
+    {
+      "country": "Mexico",
+      "count": 1,
+      "pct": 1.2
+    }
+  ],
+  "generated_at": "2026-12-06T18:12:01-06:00",
+  "today": "2026-12-06",
+  "lifetime_unique": 40951,
+  "daily_unique": 1999,
+  "snapshot_unique": 81,
+  "attribution": {
+    "source": "SamNet Radar (https://www.samnet.dev/radar/)",
+    "repository": "https://github.com/SamNet-dev/samnet-radar",
+    "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+  },
+  "synced_at_utc": "2026-12-07T00:12:10Z"
+}

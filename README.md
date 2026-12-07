@@ -70,15 +70,18 @@ flowchart LR
 
 ## 📊 Open DFW Aviation Dataset (`data/`)
 
-If you want historical Dallas–Fort Worth airspace data **without calling any live API**, use the curated CSV & JSON exports directly in [`data/`](data/), refreshed daily by [`.github/workflows/sync-open-data.yml`](.github/workflows/sync-open-data.yml):
+If you want historical Dallas–Fort Worth airspace data **without calling any live API**, use the curated CSV & JSON exports directly in [`data/`](data/), refreshed automatically twice daily (`06:15 UTC` & `18:15 UTC`) by [`.github/workflows/sync-open-data.yml`](.github/workflows/sync-open-data.yml):
 
 | File | Description |
 | :--- | :--- |
-| [`data/dfw_daily_traffic.csv`](data/dfw_daily_traffic.csv) | Daily unique aircraft, 3-hour deduplicated sightings, and collector snapshots (`2025-12-15` → present). |
+| [`data/dfw_daily_traffic.csv`](data/dfw_daily_traffic.csv) | Daily unique aircraft, 3-hour deduplicated sightings, and collector snapshots (`2025-12-15` → present; preserves >365-day archive). |
 | [`data/dfw_daily_traffic.json`](data/dfw_daily_traffic.json) | Same daily time series in structured JSON with metadata. |
 | [`data/dfw_insights.json`](data/dfw_insights.json) | Hall of Fame records, Day-of-Week averages, Hourly Traffic Banks, Fleet Loyalty distribution, 12+ month trends, 24-sector Polar RF reach, and Rare/Military vault counts. |
 | [`data/dfw_airlines.json`](data/dfw_airlines.json) | Top ICAO 3-letter airline callsign counts (`lifetime` & `today`). |
 | [`data/dfw_aircraft_types.json`](data/dfw_aircraft_types.json) | Top ICAO aircraft type codes (`lifetime` & `today`). |
+| [`data/dfw_top_aircraft.csv`](data/dfw_top_aircraft.csv) | Top 500 most frequently spotted DFW tails (`reg`, `type`, `hex`, `seen_count`, first/last seen). |
+| [`data/dfw_top_aircraft.json`](data/dfw_top_aircraft.json) | Full Top 500 leaderboard JSON including recent flight callsigns. |
+| [`data/dfw_origins.json`](data/dfw_origins.json) | Aircraft country-of-registration breakdown (`lifetime`, `daily`, and `snapshot`). |
 
 Run the zero-dependency Python analyzer directly on the checked-in CSV:
 

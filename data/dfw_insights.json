@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T18:00:02-06:00",
+  "generated_at": "2026-12-06T18:12:01-06:00",
   "timezone": "America/Chicago",
   "hall_of_fame": {
     "tracking_since": "2025-12-15",
     "days_logged": 350,
-    "total_snapshots": 485405,
+    "total_snapshots": 485417,
     "total_aircraft": 40951,
     "busiest_day": {
       "day": "2026-03-26",
@@ -28,10 +28,10 @@
     }
   },
   "fleet_loyalty": {
-    "one_time": 5123,
-    "occasional": 17762,
-    "regular": 10009,
-    "frequent_locals": 8057
+    "one_time": 5122,
+    "occasional": 17763,
+    "regular": 10008,
+    "frequent_locals": 8058
   },
   "day_of_week": [
     {
@@ -299,18 +299,73 @@
   "special_sightings": [
     {
       "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:00:02-06:00",
+      "seen_at": "2026-12-06T18:12:01-06:00",
+      "reg": "N718AN",
+      "hex": "a999d2",
+      "type": "B77W",
+      "callsign": "AAL81",
+      "reason": "HEAVY_A5",
+      "alt_baro": 16325,
+      "gs_kt": 386.2
+    },
+    {
+      "day": "2026-12-06",
+      "seen_at": "2026-12-06T18:12:01-06:00",
+      "reg": "TC-LLH",
+      "hex": "4bb188",
+      "type": "B789",
+      "callsign": "THY83J",
+      "reason": "HEAVY_A5",
+      "alt_baro": 24000,
+      "gs_kt": 304.6
+    },
+    {
+      "day": "2026-12-06",
+      "seen_at": "2026-12-06T18:10:02-06:00",
       "reg": "D-AIGX",
       "hex": "3c64f8",
       "type": "A343",
       "callsign": "DLH439",
       "reason": "HEAVY_A5",
-      "alt_baro": 13350,
-      "gs_kt": 409.2
+      "alt_baro": 22150,
+      "gs_kt": 533.5
     },
     {
       "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:00:02-06:00",
+      "seen_at": "2026-12-06T18:10:02-06:00",
+      "reg": "HL7420",
+      "hex": "71bc20",
+      "type": "B744",
+      "callsign": "AIH242",
+      "reason": "HEAVY_A5",
+      "alt_baro": 3650,
+      "gs_kt": 157.0
+    },
+    {
+      "day": "2026-12-06",
+      "seen_at": "2026-12-06T18:08:02-06:00",
+      "reg": "N323CM",
+      "hex": "a379b3",
+      "type": "B763",
+      "callsign": "ABX5790",
+      "reason": "HEAVY_A5",
+      "alt_baro": 32000,
+      "gs_kt": 383.3
+    },
+    {
+      "day": "2026-12-06",
+      "seen_at": "2026-12-06T18:07:01-06:00",
+      "reg": "N624FE",
+      "hex": "a8259b",
+      "type": "MD11",
+      "callsign": "FDX509",
+      "reason": "HEAVY_A5",
+      "alt_baro": 35950,
+      "gs_kt": 370.6
+    },
+    {
+      "day": "2026-12-06",
+      "seen_at": "2026-12-06T18:05:01-06:00",
       "reg": "N278FE",
       "hex": "a2c4b6",
       "type": "B763",
@@ -318,50 +373,6 @@
       "reason": "HEAVY_A5",
       "alt_baro": 34025,
       "gs_kt": 357.3
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:00:02-06:00",
-      "reg": "HL7420",
-      "hex": "71bc20",
-      "type": "B744",
-      "callsign": "AIH242",
-      "reason": "HEAVY_A5",
-      "alt_baro": 10800,
-      "gs_kt": 253.4
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:00:02-06:00",
-      "reg": "N718AN",
-      "hex": "a999d2",
-      "type": "B77W",
-      "callsign": "AAL81",
-      "reason": "HEAVY_A5",
-      "alt_baro": 34725,
-      "gs_kt": 480.1
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T18:00:02-06:00",
-      "reg": "N323CM",
-      "hex": "a379b3",
-      "type": "B763",
-      "callsign": "ABX5790",
-      "reason": "HEAVY_A5",
-      "alt_baro": 32025,
-      "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T17:59:01-06:00",
-      "reg": "N624FE",
-      "hex": "a8259b",
-      "type": "MD11",
-      "callsign": "",
-      "reason": "HEAVY_A5",
-      "alt_baro": null,
-      "gs_kt": null
     },
     {
       "day": "2026-12-06",
@@ -835,17 +846,6 @@
       "reason": "HEAVY_A5",
       "alt_baro": null,
       "gs_kt": null
-    },
-    {
-      "day": "2026-12-06",
-      "seen_at": "2026-12-06T14:00:02-06:00",
-      "reg": "05-4613",
-      "hex": "ae189a",
-      "type": "B737",
-      "callsign": "SPAR10",
-      "reason": "MILITARY",
-      "alt_baro": null,
-      "gs_kt": null
     }
   ],
   "coverage_polar": [
@@ -887,9 +887,9 @@
     {
       "sector": 5,
       "bearing_deg": 75,
-      "max_nm": 105.2,
-      "best_reg": "N8580Z",
-      "best_alt": 39000
+      "max_nm": 116.2,
+      "best_reg": "N7875A",
+      "best_alt": null
     },
     {
       "sector": 6,
@@ -922,9 +922,9 @@
     {
       "sector": 10,
       "bearing_deg": 150,
-      "max_nm": 64.5,
-      "best_reg": "N939CF",
-      "best_alt": 43000
+      "max_nm": 78.6,
+      "best_reg": "XA-MFM",
+      "best_alt": 34000
     },
     {
       "sector": 11,
@@ -957,23 +957,23 @@
     {
       "sector": 15,
       "bearing_deg": 225,
-      "max_nm": 87.1,
-      "best_reg": "N8899H",
-      "best_alt": null
+      "max_nm": 103.5,
+      "best_reg": "N805FT",
+      "best_alt": 39950
     },
     {
       "sector": 16,
       "bearing_deg": 240,
-      "max_nm": 54.2,
-      "best_reg": "N436AN",
-      "best_alt": 23050
+      "max_nm": 120.8,
+      "best_reg": "N805FT",
+      "best_alt": null
     },
     {
       "sector": 17,
       "bearing_deg": 255,
-      "max_nm": 73.3,
-      "best_reg": "N436AN",
-      "best_alt": 24000
+      "max_nm": 81.8,
+      "best_reg": "N606SK",
+      "best_alt": 28000
     },
     {
       "sector": 18,
@@ -985,9 +985,9 @@
     {
       "sector": 19,
       "bearing_deg": 285,
-      "max_nm": 104.1,
-      "best_reg": "N125AA",
-      "best_alt": 27300
+      "max_nm": 133.6,
+      "best_reg": "N236FR",
+      "best_alt": null
     },
     {
       "sector": 20,
@@ -999,9 +999,9 @@
     {
       "sector": 21,
       "bearing_deg": 315,
-      "max_nm": 139.1,
-      "best_reg": "N37486",
-      "best_alt": 34000
+      "max_nm": 147.4,
+      "best_reg": "N618PB",
+      "best_alt": 45000
     },
     {
       "sector": 22,
@@ -1085,5 +1085,5 @@
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:01:34Z"
+  "synced_at_utc": "2026-12-07T00:12:10Z"
 }

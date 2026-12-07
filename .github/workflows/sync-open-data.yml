@@ -2,9 +2,12 @@ name: Sync Open DFW ADS-B Data
 
 on:
   schedule:
-    # Daily at 06:15 UTC (00:15 America/Chicago CST / 01:15 CDT)
-    - cron: "15 6 * * *"
+    # Run twice daily at 06:15 UTC (00:15 CT) and 18:15 UTC (12:15 CT)
+    - cron: "15 6,18 * * *"
   workflow_dispatch:
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
 
 permissions:
   contents: write

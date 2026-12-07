@@ -4,51 +4,51 @@
     "repository": "https://github.com/SamNet-dev/samnet-radar",
     "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
   },
-  "synced_at_utc": "2026-12-07T00:01:34Z",
+  "synced_at_utc": "2026-12-07T00:12:10Z",
   "lifetime": [
     {
       "prefix": "AAL",
-      "count": 400267,
+      "count": 400280,
       "unique_callsigns": 3811
     },
     {
       "prefix": "SWA",
-      "count": 169899,
+      "count": 169905,
       "unique_callsigns": 4594
     },
     {
       "prefix": "ENY",
-      "count": 129504,
+      "count": 129510,
       "unique_callsigns": 941
     },
     {
       "prefix": "DAL",
-      "count": 77838,
+      "count": 77841,
       "unique_callsigns": 1149
     },
     {
       "prefix": "UAL",
-      "count": 74541,
+      "count": 74547,
       "unique_callsigns": 2125
     },
     {
       "prefix": "SKW",
-      "count": 56450,
+      "count": 56453,
       "unique_callsigns": 1100
     },
     {
       "prefix": "JIA",
-      "count": 41539,
+      "count": 41541,
       "unique_callsigns": 586
     },
     {
       "prefix": "FFT",
-      "count": 32406,
-      "unique_callsigns": 563
+      "count": 32407,
+      "unique_callsigns": 564
     },
     {
       "prefix": "EJA",
-      "count": 32037,
+      "count": 32038,
       "unique_callsigns": 768
     },
     {
@@ -58,7 +58,7 @@
     },
     {
       "prefix": "FDX",
-      "count": 15703,
+      "count": 15704,
       "unique_callsigns": 516
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "prefix": "ASH",
-      "count": 12854,
+      "count": 12855,
       "unique_callsigns": 296
     },
     {
@@ -103,7 +103,7 @@
     },
     {
       "prefix": "VOI",
-      "count": 6268,
+      "count": 6269,
       "unique_callsigns": 119
     },
     {
@@ -278,7 +278,7 @@
     },
     {
       "prefix": "ROU",
-      "count": 1234,
+      "count": 1235,
       "unique_callsigns": 68
     },
     {
@@ -328,7 +328,7 @@
     },
     {
       "prefix": "THY",
-      "count": 1076,
+      "count": 1077,
       "unique_callsigns": 28
     },
     {
@@ -368,7 +368,7 @@
     },
     {
       "prefix": "GJS",
-      "count": 923,
+      "count": 924,
       "unique_callsigns": 64
     },
     {
@@ -510,48 +510,48 @@
   "today": [
     {
       "prefix": "AAL",
-      "count": 760,
-      "unique_callsigns": 602
+      "count": 773,
+      "unique_callsigns": 612
     },
     {
       "prefix": "SWA",
-      "count": 363,
-      "unique_callsigns": 320
+      "count": 369,
+      "unique_callsigns": 326
     },
     {
       "prefix": "ENY",
-      "count": 261,
-      "unique_callsigns": 191
+      "count": 267,
+      "unique_callsigns": 194
     },
     {
       "prefix": "UAL",
-      "count": 176,
-      "unique_callsigns": 157
+      "count": 182,
+      "unique_callsigns": 163
     },
     {
       "prefix": "DAL",
-      "count": 157,
-      "unique_callsigns": 134
+      "count": 160,
+      "unique_callsigns": 137
     },
     {
       "prefix": "SKW",
-      "count": 148,
-      "unique_callsigns": 118
+      "count": 151,
+      "unique_callsigns": 119
     },
     {
       "prefix": "EJA",
-      "count": 94,
-      "unique_callsigns": 69
+      "count": 95,
+      "unique_callsigns": 70
     },
     {
       "prefix": "JIA",
-      "count": 85,
-      "unique_callsigns": 57
+      "count": 87,
+      "unique_callsigns": 59
     },
     {
       "prefix": "FFT",
-      "count": 66,
-      "unique_callsigns": 64
+      "count": 67,
+      "unique_callsigns": 65
     },
     {
       "prefix": "LXJ",
@@ -565,13 +565,13 @@
     },
     {
       "prefix": "ASH",
-      "count": 25,
-      "unique_callsigns": 24
+      "count": 26,
+      "unique_callsigns": 25
     },
     {
       "prefix": "FDX",
-      "count": 20,
-      "unique_callsigns": 18
+      "count": 21,
+      "unique_callsigns": 19
     },
     {
       "prefix": "JSX",
@@ -595,8 +595,8 @@
     },
     {
       "prefix": "VOI",
-      "count": 13,
-      "unique_callsigns": 9
+      "count": 14,
+      "unique_callsigns": 10
     },
     {
       "prefix": "JBU",
@@ -604,14 +604,14 @@
       "unique_callsigns": 12
     },
     {
+      "prefix": "GJS",
+      "count": 12,
+      "unique_callsigns": 10
+    },
+    {
       "prefix": "UCA",
       "count": 11,
       "unique_callsigns": 11
-    },
-    {
-      "prefix": "GJS",
-      "count": 11,
-      "unique_callsigns": 9
     },
     {
       "prefix": "ATN",
@@ -654,6 +654,11 @@
       "unique_callsigns": 4
     },
     {
+      "prefix": "ROU",
+      "count": 7,
+      "unique_callsigns": 6
+    },
+    {
       "prefix": "ACA",
       "count": 7,
       "unique_callsigns": 7
@@ -662,11 +667,6 @@
       "prefix": "VXP",
       "count": 6,
       "unique_callsigns": 6
-    },
-    {
-      "prefix": "ROU",
-      "count": 6,
-      "unique_callsigns": 5
     },
     {
       "prefix": "JTZ",
@@ -984,6 +984,11 @@
       "unique_callsigns": 1
     },
     {
+      "prefix": "THY",
+      "count": 1,
+      "unique_callsigns": 1
+    },
+    {
       "prefix": "SPA",
       "count": 1,
       "unique_callsigns": 1
@@ -1000,11 +1005,6 @@
     },
     {
       "prefix": "SIA",
-      "count": 1,
-      "unique_callsigns": 1
-    },
-    {
-      "prefix": "SBE",
       "count": 1,
       "unique_callsigns": 1
     }
