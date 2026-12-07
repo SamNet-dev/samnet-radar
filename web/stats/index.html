@@ -403,6 +403,13 @@
 
         <!-- Desktop Actions -->
         <div class="hidden md:flex items-center gap-4">
+          <a href="https://github.com/SamNet-dev/samnet-radar" target="_blank" rel="noopener noreferrer"
+            class="flex items-center gap-1.5 rounded-lg bg-slate-900/60 border border-slate-700/60 px-3 py-2 text-xs font-semibold text-slate-300 hover:bg-slate-800 hover:text-white hover:border-slate-500 transition focus-ring"
+            title="View source code and daily open DFW dataset on GitHub">
+            <i class="ph ph-github-logo"></i>
+            <span>GitHub</span>
+          </a>
+
           <button onclick="UI.switchTab('api')" type="button"
             class="flex items-center gap-1.5 rounded-lg bg-sky-500/10 border border-sky-500/30 px-3 py-2 text-xs font-semibold text-sky-300 hover:bg-sky-500/20 hover:text-white transition focus-ring">
             <i class="ph ph-brackets-curly"></i>
@@ -445,6 +452,10 @@
 
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="hidden md:hidden border-t border-slate-800 bg-slate-950 p-4 space-y-3 animate-fade-in">
+      <a href="https://github.com/SamNet-dev/samnet-radar" target="_blank" rel="noopener noreferrer"
+        class="w-full flex items-center gap-3 rounded-lg bg-slate-900 px-4 py-3 text-sm text-slate-200 border border-slate-700">
+        <i class="ph ph-github-logo"></i> GitHub &amp; Open Data
+      </a>
       <button onclick="UI.switchTab('api')" type="button"
         class="w-full flex items-center gap-3 rounded-lg bg-sky-500/10 px-4 py-3 text-sm text-sky-300 border border-sky-500/30">
         <i class="ph ph-brackets-curly"></i> API Access &amp; Docs
