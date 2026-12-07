@@ -172,6 +172,9 @@ Edit `.env` with your local `readsb` / `tar1090` `aircraft.json` URL, station la
 3. Configure your cron collector & daily SQLite hot backup using [`deploy/crontab.example`](deploy/crontab.example).
 4. Add nginx reverse proxy & rate limiting from [`deploy/nginx-radar.conf`](deploy/nginx-radar.conf) and reload nginx.
 
+> [!TIP]
+> **Full Ground-Up Beginner Guide:** Read our step-by-step walkthrough — from Raspberry Pi Zero parts & `readsb` setup to SQLite, FastAPI, Nginx, UI customization, and GitHub Actions automation — in the **[SamNet Radar Wiki](https://github.com/SamNet-dev/samnet-radar/wiki)** (also mirrored in [`docs/wiki/Home.md`](docs/wiki/Home.md)). Want to contribute? See [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ---
 
 ## 📜 Licensing & Mandatory Attribution
