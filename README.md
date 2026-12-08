@@ -62,7 +62,7 @@ flowchart LR
     DB --> API["FastAPI Service (Uvicorn)<br/>backend/radar_api.py<br/>127.0.0.1:8099"]
     API -->|Rate-Limited Proxy<br/>5 req/s + 10 conn/IP| NGINX["Nginx Edge + HTTP 429"]
     NGINX -->|HTTPS| USERS["Browsers, Scripts & Apps"]
-    NGINX -->|Daily 06:15 UTC| GHA["GitHub Actions<br/>scripts/sync_open_data.py"]
+    NGINX -->|Every 2 weeks (1st & 15th)| GHA["GitHub Actions<br/>scripts/sync_open_data.py"]
     GHA -->|CSV + JSON Commits| REPO["data/ Open DFW Dataset<br/>(CC BY 4.0)"]
 ```
 
@@ -70,7 +70,7 @@ flowchart LR
 
 ## 📊 Open DFW Aviation Dataset (`data/`)
 
-If you want historical Dallas–Fort Worth airspace data **without calling any live API**, use the curated CSV & JSON exports directly in [`data/`](data/), refreshed automatically twice daily (`06:15 UTC` & `18:15 UTC`) by [`.github/workflows/sync-open-data.yml`](.github/workflows/sync-open-data.yml):
+If you want historical Dallas–Fort Worth airspace data **without calling any live API**, use the curated CSV & JSON exports directly in [`data/`](data/), refreshed automatically every 2 weeks (`1st` & `15th` at `06:15 UTC`) by [`.github/workflows/sync-open-data.yml`](.github/workflows/sync-open-data.yml):
 
 | File | Description |
 | :--- | :--- |

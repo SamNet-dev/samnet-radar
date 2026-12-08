@@ -14,8 +14,8 @@ Building a flight radar sounds complicated, but it breaks down into **5 simple p
    Every minute, a Linux server (or another Pi) reads `aircraft.json` from the Pi Zero over the local network, cleans the callsigns/types, and saves the history into a **SQLite database** (`radar_stats.sqlite3`).
 4. **FastAPI + Nginx Web Server (`backend/radar_api.py`)**  
    A small Python web server (FastAPI) reads that SQLite database and turns it into fast JSON endpoints (`/radar/api/v1/live`, `/v1/stats`, `/v1/insights`, `/v1/winds`, etc.). **Nginx** puts HTTPS in front of everything and blocks abusive polling (`5 req/sec` limit).
-5. **Frontend Web Pages (`web/`) + Daily GitHub Sync**  
-   Static HTML/JS pages display the live map (`/radar/`), charts (`/radar/stats/`), and interactive API tester (`/radar/api-docs/`). Twice a day, a GitHub Action pulls summary endpoints into `data/` so anyone can download CSV/JSON datasets without overloading the home server.
+5. **Frontend Web Pages (`web/`) + Bi-Weekly GitHub Sync**  
+   Static HTML/JS pages display the live map (`/radar/`), charts (`/radar/stats/`), and interactive API tester (`/radar/api-docs/`). Every 2 weeks (`1st` & `15th`), a GitHub Action pulls summary endpoints into `data/` so anyone can download CSV/JSON datasets without overloading the home server.
 
 ---
 

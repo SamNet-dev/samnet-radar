@@ -2,8 +2,8 @@ name: Sync Open DFW ADS-B Data
 
 on:
   schedule:
-    # Run twice daily at 06:15 UTC (00:15 CT) and 18:15 UTC (12:15 CT)
-    - cron: "15 6,18 * * *"
+    # Run every 2 weeks (1st and 15th of each month at 06:15 UTC / 00:15 CT)
+    - cron: "15 6 1,15 * *"
   workflow_dispatch:
 
 env:
@@ -42,7 +42,7 @@ jobs:
           git config user.email "sam@samnet.dev"
           if [ -n "$(git status --porcelain data/)" ]; then
             git add data/
-            git commit -m "data: sync daily DFW ADS-B stats ($(date -u +%Y-%m-%d))"
+            git commit -m "data: sync DFW ADS-B stats ($(date -u +%Y-%m-%d))"
             git push
           else
             echo "No changes in data/ to commit."

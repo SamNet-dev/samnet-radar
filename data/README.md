@@ -9,7 +9,7 @@ Live daily-synced airspace telemetry collected from a single-station **Raspberry
 
 ---
 
-## Included Files (Auto-Updated Twice Daily via GitHub Actions)
+## Included Files (Auto-Updated Every 2 Weeks via GitHub Actions)
 
 | File | Format | Description |
 | :--- | :--- | :--- |

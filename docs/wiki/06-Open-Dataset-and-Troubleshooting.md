@@ -5,7 +5,7 @@
 You never have to manually upload CSVs to GitHub:
 
 1. Your Raspberry Pi Zero + server collect minute-by-minute ADS-B data into SQLite.
-2. Twice a day (`06:15 UTC` and `18:15 UTC`), GitHub Actions runs **`.github/workflows/sync-open-data.yml`**.
+2. Every 2 weeks (`1st` & `15th` at `06:15 UTC`), GitHub Actions runs **`.github/workflows/sync-open-data.yml`**.
 3. Inside GitHub Actions, `scripts/sync_open_data.py` fetches clean public summary endpoints from `/radar/api/v1/`:
    - `daily?days=365` → `data/dfw_daily_traffic.csv` & `.json` (preserving older >365-day rows already in Git!)
    - `insights` → `data/dfw_insights.json`
